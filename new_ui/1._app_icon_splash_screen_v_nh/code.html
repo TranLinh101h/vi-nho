@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ví Nhỏ — App Icon &amp; Splash Screen</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary": "#743523",
+            "on-surface": "#1e1b16",
+            "inverse-surface": "#33302a",
+            "surface-tint": "#904b37",
+            "on-tertiary-container": "#d0ddcc",
+            "surface-dim": "#dfd9d0",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed": "#3a0a01",
+            "surface": "#fff8f0",
+            "secondary-container": "#f8d9cc",
+            "tertiary-container": "#566255",
+            "outline": "#86736e",
+            "tertiary-fixed": "#d9e6d5",
+            "inverse-on-surface": "#f7f0e7",
+            "on-tertiary-fixed-variant": "#3e4a3d",
+            "primary-fixed-dim": "#ffb5a0",
+            "secondary-fixed": "#fbdccf",
+            "background": "#fff8f0",
+            "error": "#ba1a1a",
+            "surface-container-highest": "#e8e2d9",
+            "on-error-container": "#93000a",
+            "secondary": "#70594f",
+            "on-secondary-fixed-variant": "#574239",
+            "primary-fixed": "#ffdbd1",
+            "on-background": "#1e1b16",
+            "on-error": "#ffffff",
+            "on-surface-variant": "#54433f",
+            "on-secondary-fixed": "#281810",
+            "surface-variant": "#e8e2d9",
+            "tertiary-fixed-dim": "#bdcaba",
+            "on-primary-fixed-variant": "#733422",
+            "outline-variant": "#d9c1bb",
+            "inverse-primary": "#ffb5a0",
+            "on-primary-container": "#ffcfc2",
+            "surface-bright": "#fff8f0",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed": "#131e14",
+            "on-secondary": "#ffffff",
+            "surface-container": "#f4ede4",
+            "surface-container-high": "#eee7de",
+            "tertiary": "#3f4a3e",
+            "primary-container": "#914c38",
+            "surface-container-low": "#f9f3ea",
+            "surface-container-lowest": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-secondary-container": "#755e53",
+            "secondary-fixed-dim": "#dec0b4"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "title-lg": ["Be Vietnam Pro"],
+            "headline-sm": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-lg": ["Be Vietnam Pro"],
+            "body-sm": ["Be Vietnam Pro"],
+            "headline-md": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"],
+            "label-lg": ["Be Vietnam Pro"],
+            "label-md": ["Be Vietnam Pro"],
+            "display-lg": ["Be Vietnam Pro"],
+            "label-sm": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "title-lg": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+            "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+    }
+    .splash-glow {
+      transition: background-color 0.35s ease;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen antialiased selection:bg-secondary-container selection:text-on-surface">
+<main class="max-w-xl mx-auto px-margin py-space-xl flex flex-col gap-space-lg">
+<!-- Phần trên: Card hiển thị App Icon (1:1) -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-space-lg flex flex-col items-center gap-space-md">
+<div class="w-full flex items-center justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary">Biểu tượng ứng dụng</span>
+<h1 class="font-headline-sm text-headline-sm text-on-surface">App Icon (1:1)</h1>
+</div>
+<span class="px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md">
+          1024 × 1024
+        </span>
+</div>
+<!-- App Icon 1:1 -->
+<div class="py-space-sm flex flex-col items-center gap-space-md">
+<div class="w-44 h-44 rounded-xl bg-surface border border-outline-variant/50 p-3 flex items-center justify-center shadow-sm">
+<img class="w-full h-full object-contain rounded-lg" data-alt="A cute 2D flat-warm illustration of a tiny peach-brown leather wallet holding a shiny gold coin, with an adorable pink piggy bank face peeking out from behind it. Set on a soft warm cream background, surrounded by 12 tiny golden star dots arranged in a gentle circle representing the 12 zodiacs. Soft rounded outlines, cozy minimalist mobile app icon style, crisp and clear at small sizes, no text." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX1-nBCVxO0qkgbtzYSmHfC4ejHIwvDtLk8R2Zo6696BePTVCO2m4J0dHNxzw97f7LaFIYuXvNcIgYnnjlngUyNiwJQDtimzaOjh4FXpcZCRIcHkmNhcDsBt6YnlGpUoa34ZJK1tYRRNVtceBsiorIEbb8B_svz4wg5NqFi9jsdoMz0NbW48blovhoDPhjoEV9XY6q3Buyyq8f4eG2Pb3IWjdJpf1ADeLRlIgVl3Ah"/>
+</div>
+<!-- Preview kích thước nhỏ -->
+<div class="flex items-center gap-space-md bg-surface-container-low px-4 py-2.5 rounded-full border border-outline-variant/30">
+<div class="w-10 h-10 rounded-lg bg-surface border border-outline-variant/40 overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A cute 2D flat-warm illustration of a tiny peach-brown leather wallet holding a shiny gold coin, with an adorable pink piggy bank face peeking out from behind it. Set on a soft warm cream background, surrounded by 12 tiny golden star dots arranged in a gentle circle representing the 12 zodiacs. Soft rounded outlines, cozy minimalist mobile app icon style, crisp and clear at small sizes, no text." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYqQwHZ3SbjJsIpAe2EiJYx_TBS_-3Cpj0v8X88jZ232zVNtf3K2IjvtxpRAt_rgvH0Ocq7Z9Kno4s9p00FC66CrBKSdvjtlScaqUzB2C9Fmn50DNcWA7iPC-XLfJ45IpL-iIx7SsIC5cKe8eofQAtECfZpAj4Sy4nQwdJhaPxglFsKg1Ie5nCPWOowcvmg2GPf1IbgbK07IEXSyxtq4LNVPSE9mpowM6pL0w8uH4x"/>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+            Hiển thị rõ nét trên màn hình chính
+          </span>
+</div>
+</div>
+</section>
+<!-- Phần dưới: Khung xem trước Màn hình Splash (390x844) -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-space-lg flex flex-col items-center gap-space-md">
+<div class="w-full flex items-center justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary">Xem trước giao diện</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Màn hình Splash (390 × 844)</h2>
+</div>
+<span class="px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md" id="zodiac-badge">
+          Tuổi Hợi
+        </span>
+</div>
+<!-- Bộ chọn màu con giáp -->
+<div class="w-full flex flex-wrap items-center justify-center gap-space-sm">
+<button class="zodiac-btn min-h-[44px] px-4 rounded-full bg-secondary-container text-on-surface font-label-md text-label-md border border-outline-variant/40 transition-transform active:scale-95" onclick="setZodiac('Tuổi Hợi', 'bg-surface', 'bg-secondary-container')" type="button">
+          Hợi • Đào ấm
+        </button>
+<button class="zodiac-btn min-h-[44px] px-4 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md border border-outline-variant/40 transition-transform active:scale-95" onclick="setZodiac('Tuổi Mão', 'bg-surface', 'bg-tertiary-fixed')" type="button">
+          Mão • Xanh cốm
+        </button>
+<button class="zodiac-btn min-h-[44px] px-4 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md border border-outline-variant/40 transition-transform active:scale-95" onclick="setZodiac('Tuổi Tuất', 'bg-surface', 'bg-primary-fixed')" type="button">
+          Tuất • Đất nung
+        </button>
+</div>
+<!-- Khung điện thoại 390x844 (tỷ lệ thu gọn vừa khung) -->
+<div class="w-full max-w-[340px] aspect-[390/844] rounded-xl border border-outline-variant/60 bg-surface overflow-hidden flex flex-col justify-between p-space-lg shadow-sm relative">
+<!-- Vùng ánh sáng nhẹ theo màu con giáp -->
+<div class="splash-glow absolute inset-x-0 top-0 h-48 bg-secondary-container/40 rounded-b-full blur-2xl pointer-events-none" id="splash-tint"></div>
+<!-- Status bar giả lập -->
+<div class="relative z-10 flex items-center justify-between px-2 pt-1">
+<span class="font-label-md text-label-md text-on-surface">9:41</span>
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-base" data-icon="signal_cellular_alt">signal_cellular_alt</span>
+<span class="material-symbols-outlined text-base" data-icon="wifi">wifi</span>
+<span class="material-symbols-outlined text-base" data-icon="battery_full">battery_full</span>
+</div>
+</div>
+<!-- Trung tâm Splash Screen: Logo Ví Nhỏ + Tên + Dòng phụ -->
+<div class="relative z-10 flex flex-col items-center text-center gap-space-md my-auto px-2">
+<div class="w-28 h-28 rounded-xl bg-surface-container-lowest border border-outline-variant/40 p-2.5 flex items-center justify-center shadow-sm">
+<img class="w-full h-full object-contain rounded-lg" data-alt="A cute 2D flat-warm illustration of a tiny peach-brown leather wallet holding a shiny gold coin, with an adorable pink piggy bank face peeking out from behind it. Set on a soft warm cream background, surrounded by 12 tiny golden star dots arranged in a gentle circle representing the 12 zodiacs. Soft rounded outlines, cozy minimalist mobile app icon style, crisp and clear at small sizes, no text." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0GXlUB9mLZkuz_2XFFHczR6C1jIotB_zIAyXT9qvfgc0wAf7tZ90DQRqvuKm5DAno4fb_8eBHGTfxtjOvD0E1d_n6GUjN4FfQLWZsiGw8kSAJOfUC5v7kmRLv2QvHUehgyCW8-0cmGGIz1NZDdg7CN1S2U-YbbEKD-v4ZncZ4yI8RYJ2qvY1X2jW7y5tNKZyrW5I_9hCU8q-w9sq7tTidP3kQjQ09EG4jjy7FeqTl"/>
+</div>
+<div class="flex flex-col items-center gap-space-xs">
+<h3 class="font-display-lg text-display-lg text-on-secondary-fixed tracking-tight">
+              Ví Nhỏ
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[260px]">
+              Ghi chi tiêu cùng linh vật 12 con giáp • 100% Offline
+            </p>
+</div>
+</div>
+<!-- Footer nhẹ của Splash -->
+<div class="relative z-10 flex flex-col items-center gap-space-sm pb-2">
+<div class="w-8 h-1 rounded-full bg-primary-container/30"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">
+            TinyWallet • Phiên bản 1.0
+          </span>
+</div>
+</div>
+</section>
+</main>
+<script>
+    function setZodiac(name, _bgClass, tintClass) {
+      document.getElementById('zodiac-badge').textContent = name;
+      const tintEl = document.getElementById('splash-tint');
+      tintEl.className = 'splash-glow absolute inset-x-0 top-0 h-48 rounded-b-full blur-2xl pointer-events-none ' + tintClass + '/45';
+
+      const buttons = document.querySelectorAll('.zodiac-btn');
+      buttons.forEach(btn => {
+        if (btn.textContent.includes(name.replace('Tuổi ', ''))) {
+          btn.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+          btn.classList.add('bg-secondary-container', 'text-on-surface');
+        } else {
+          btn.classList.remove('bg-secondary-container', 'text-on-surface');
+          btn.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        }
+      });
+    }
+  </script>
+</body></html>

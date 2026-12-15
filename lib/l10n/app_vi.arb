@@ -1,0 +1,343 @@
+{
+  "@@locale": "vi",
+  "brandName": "Ví Nhỏ",
+  "settings": "Cài đặt",
+  "bookName": "Tên sổ",
+  "bookNameHint": "Để trống để dùng tên mặc định.",
+  "saveName": "Lưu tên sổ",
+  "appearance": "Giao diện & 12 Con Giáp",
+  "zodiacPicker": "Chọn con giáp",
+  "livePreview": "Xem trước giao diện",
+  "language": "Ngôn ngữ",
+  "calendar": "Lịch",
+  "summary": "Tổng kết",
+  "reminders": "Nhắc nhở",
+  "back": "Quay lại",
+  "sick": "Ốm và lấm lem",
+  "panic": "Hoảng loạn",
+  "happy": "Mừng rỡ",
+  "calm": "An tâm",
+  "close": "Đóng",
+  "cancel": "Hủy",
+  "selectMonthYear": "Chọn tháng và năm",
+  "previousYear": "Năm trước",
+  "selectYear": "Chọn năm",
+  "nextYear": "Năm sau",
+  "select": "Chọn",
+  "summaryError": "Chưa đọc được dữ liệu tổng kết.",
+  "day": "Ngày",
+  "month": "Tháng",
+  "noBudget": "Không đặt hạn mức",
+  "categoryBreakdown": "Chi tiết theo danh mục",
+  "emptySummary": "Chưa có khoản chi trong khoảng thời gian này.",
+  "categoryError": "Chưa đọc được các khoản chi trong danh mục.",
+  "categoryEmpty": "Danh mục này không có khoản chi trong khoảng thời gian đã chọn.",
+  "notificationPermission": "Cho phép thông báo cho ứng dụng trong cài đặt Android.",
+  "settingsSaveError": "Chưa lưu được cài đặt.",
+  "restoreQuestion": "Khôi phục bản sao lưu?",
+  "restoreWarning": "Khoản chi, ảnh hóa đơn, nhắc nhở và cài đặt hiện tại sẽ được thay thế.",
+  "restore": "Khôi phục",
+  "restoreSuccess": "Đã khôi phục bản sao lưu.",
+  "backupTooLarge": "Bản sao lưu vượt quá 128 MB.",
+  "backupSaved": "Đã lưu bản sao Ví Nhỏ.",
+  "backupInvalid": "Tệp sao lưu không hợp lệ hoặc vượt quá 128 MB.",
+  "restoreError": "Chưa khôi phục được dữ liệu.",
+  "backupError": "Chưa lưu được bản sao.",
+  "pinHelp": "Nhấn giữ màn hình chính, chọn Tiện ích rồi tìm tên ứng dụng.",
+  "settingsReadError": "Chưa đọc được cài đặt.",
+  "dailyReminder": "Nhắc ghi chi tiêu hằng ngày",
+  "widgetPreview": "Xem trước tiện ích màn hình chính (4×2)",
+  "pinWidget": "Ghim tiện ích",
+  "backups": "Sao lưu & khôi phục",
+  "backupDescription": "Tệp JSON chứa dữ liệu và ảnh hóa đơn.",
+  "backup": "Sao lưu",
+  "tipSupporter": "Ủng hộ Ví Nhỏ & nhà phát triển • Cảm ơn bạn!",
+  "tipTitle": "Ủng hộ Ví Nhỏ & nhà phát triển",
+  "privacy": "Chính sách quyền riêng tư",
+  "spendingGoals": "Mục tiêu chi tiêu",
+  "dailyLimit": "Hạn mức ngày",
+  "monthlyLimit": "Hạn mức tháng",
+  "budgetHelp": "Nhập 0 để bỏ hạn mức. Linh vật đổi biểu cảm khi bạn vượt hạn mức và khỏe lại khi sang tháng mới.",
+  "saveBudget": "Lưu hạn mức",
+  "invalidBudget": "Nhập hạn mức hợp lệ",
+  "widgetEmpty": "Hôm nay bạn chưa ghi khoản nào!",
+  "widgetUrgent": "Đến giờ ghi chi rồi! Hôm nay bạn chưa ghi khoản nào.",
+  "widgetAdd": "+ Ghi ngay",
+  "unlimited": "Không giới hạn",
+  "expenseReadError": "Chưa đọc được dữ liệu chi tiêu.",
+  "selectedDaySpent": "Chi ngày đã chọn",
+  "selectedMonthSpent": "Chi tháng đang xem",
+  "addExpense": "Thêm khoản chi",
+  "scanReceipt": "Quét hóa đơn",
+  "emptyDay": "Chưa có khoản chi nào trong ngày này",
+  "firstExpense": "+ Thêm khoản chi đầu tiên",
+  "events": "Sự kiện & Nhắc nhở",
+  "emptyEvents": "Chưa có sự kiện trong ngày này",
+  "previousMonth": "Tháng trước",
+  "nextMonth": "Tháng sau",
+  "today": "Hôm nay",
+  "remindersError": "Chưa đọc được nhắc nhở.",
+  "reminderUpdateError": "Chưa cập nhật được nhắc nhở.",
+  "reminderIntro": "Đừng bỏ lỡ hóa đơn và ngày đặc biệt",
+  "myReminders": "Của tôi",
+  "addReminder": "Thêm nhắc nhở",
+  "emptyReminders": "Bạn chưa tạo nhắc nhở nào.",
+  "specialDays": "Ngày đặc biệt",
+  "lunarSolar": "Âm & Dương lịch",
+  "pastReminder": "Đã qua",
+  "futureReminder": "Chọn thời điểm nhắc nhở trong tương lai.",
+  "saveReminderError": "Chưa lưu được nhắc nhở.",
+  "newReminder": "Thêm nhắc nhở mới",
+  "editReminder": "Sửa nhắc nhở",
+  "reminderName": "Tên nhắc nhở",
+  "requireReminderName": "Nhập tên nhắc nhở",
+  "repeat": "Lặp lại",
+  "saveReminder": "Lưu nhắc nhở",
+  "deleteReminderQuestion": "Xóa nhắc nhở này?",
+  "deleteReminderInfo": "Ứng dụng sẽ ngừng gửi thông báo cho nhắc nhở này.",
+  "delete": "Xóa",
+  "deleteReminderError": "Chưa xóa được nhắc nhở.",
+  "deleteReminder": "Xóa nhắc nhở",
+  "tipThanks": "Cảm ơn bạn đã ủng hộ!",
+  "tipWish": "Chúc bạn tháng này ví luôn rủng rỉnh!",
+  "tipFree": "Ví Nhỏ miễn phí và không quảng cáo",
+  "tipIntro": "Nếu Ví Nhỏ giúp bạn ghi chi tiêu dễ hơn, bạn có thể gửi tặng nhà phát triển một khoản ủng hộ.",
+  "testTip": "Chế độ thử • Không thu tiền",
+  "retry": "Thử lại",
+  "later": "Để sau nhé",
+  "receiptTooLarge": "Ảnh hóa đơn phải nhỏ hơn 20 MB.",
+  "receiptReadError": "Chưa đọc được ảnh. Bạn có thể thử lại hoặc nhập tay.",
+  "expenseSaveError": "Chưa lưu được khoản chi. Vui lòng thử lại.",
+  "editExpense": "Sửa khoản chi",
+  "manualEntry": "Nhập tay",
+  "takeReceipt": "Chụp hóa đơn",
+  "gallery": "Thư viện",
+  "scannedReceipt": "Đã quét hóa đơn",
+  "receiptPhoto": "Ảnh hóa đơn",
+  "reviewReceipt": "Kiểm tra lại trước khi lưu",
+  "reviewPhoto": "Kiểm tra ảnh trước khi lưu",
+  "missingTotal": "Chưa tìm được tổng tiền. Bạn có thể nhập số tiền bằng tay.",
+  "removeReceipt": "Bỏ ảnh hóa đơn",
+  "amount": "Số tiền",
+  "invalidAmount": "Nhập số tiền hợp lệ lớn hơn 0",
+  "note": "Ghi chú",
+  "saveExpense": "Lưu khoản chi",
+  "expenseDetail": "Chi tiết khoản chi",
+  "amountSpent": "Số tiền đã chi",
+  "savedReceipt": "Ảnh hóa đơn đã lưu",
+  "edit": "Chỉnh sửa",
+  "deleteExpenseQuestion": "Xóa khoản chi này?",
+  "deleteExpenseInfo": "Tổng chi ngày và tháng sẽ được tính lại ngay.",
+  "deleteExpenseError": "Chưa xóa được khoản chi. Vui lòng thử lại.",
+  "deleteExpense": "Xóa khoản chi",
+  "catRent": "Tiền trọ",
+  "catFood": "Ăn uống",
+  "catShopping": "Mua sắm",
+  "catTransport": "Đi lại",
+  "catBills": "Hóa đơn",
+  "catHealth": "Sức khỏe",
+  "catEntertainment": "Giải trí",
+  "catOther": "Khác",
+  "repeatNone": "Không lặp",
+  "repeatWeekly": "Hằng tuần",
+  "repeatMonthly": "Hằng tháng",
+  "repeatYearly": "Hằng năm",
+  "fullMoon": "Rằm (15 Âm lịch)",
+  "christmas": "Giáng sinh (25/12)",
+  "tet": "Tết Nguyên Đán",
+  "fullMoonSchedule": "Nhắc trước 1 ngày • Hằng tháng",
+  "christmasSchedule": "25/12 • Hằng năm",
+  "tetSchedule": "Mùng 1 tháng Giêng • Hằng năm",
+  "personalAlert": "Đến giờ nhắc nhở của bạn.",
+  "fullMoonAlert": "Ngày mai là Rằm 🌕",
+  "holidayAlert": "Chúc bạn có một ngày vui!",
+  "channelDescription": "Nhắc ghi chi tiêu, nhắc nhở cá nhân và ngày đặc biệt",
+  "tipCoffee": "Mời dev ly cà phê",
+  "tipCoffeeDetail": "Tiếp sức code đêm",
+  "tipPate": "Tặng linh vật hộp pate",
+  "tipPateDetail": "Một bữa ngon cho bạn nhỏ",
+  "tipPack": "Tài trợ cả bao hạt",
+  "tipPackDetail": "No ấm cả tháng luôn",
+  "tipStreamError": "Google Play chưa xử lý được lượt ủng hộ.",
+  "tipUnavailable": "Google Play hiện chưa khả dụng.",
+  "tipProductsError": "Chưa tải được các mức ủng hộ.",
+  "tipConnectError": "Chưa kết nối được Google Play.",
+  "tipTestError": "Chưa lưu được lượt ủng hộ thử.",
+  "tipCheckoutError": "Chưa mở được thanh toán Google Play.",
+  "tipVerifyError": "Chưa xác nhận được lượt thanh toán với Google Play.",
+  "tipPaymentError": "Google Play báo lỗi thanh toán.",
+  "tipRecordError": "Chưa xác nhận được lượt ủng hộ.",
+  "mascotStatus": "Biểu cảm hôm nay",
+  "monthlyTotal": "Tổng chi tháng {date}",
+  "@monthlyTotal": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dailyTotal": "Tổng chi ngày {date}",
+  "@dailyTotal": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetLeft": "Còn lại {amount} trong hạn mức",
+  "@budgetLeft": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetOver": "Vượt hạn mức {amount}",
+  "@budgetOver": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryCount": "{count} danh mục",
+  "@categoryCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "expenseCount": "{count} khoản",
+  "@expenseCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daySpending": "Chi tiêu ngày {date}",
+  "@daySpending": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderTimeHint": "Nhắc bạn ghi sổ lúc {time} mỗi ngày.",
+  "@reminderTimeHint": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "alertTime": "Đã {time}! Bạn đã ghi chi tiêu hôm nay chưa?",
+  "@alertTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "privacyUpdated": "Cập nhật ngày {date}",
+  "@privacyUpdated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFor": "Thông báo {title}",
+  "@notificationFor": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "fullMoonMonth": "Rằm tháng {month} âm lịch",
+  "@fullMoonMonth": {
+    "placeholders": {
+      "month": {
+        "type": "int"
+      }
+    }
+  },
+  "ratName": "Tý · Chuột",
+  "ratSick": "Chuột lấm lem rồi. Tháng mới mình dọn tổ lại nhé!",
+  "ratPanic": "Ối, đàn hạt dự trữ ngày hôm nay hết rồi!",
+  "ratHappy": "Chít chít! Mình cất từng khoản nhỏ vào tổ nha.",
+  "ratCalm": "Hôm nay kho hạt vẫn đầy. Tốt lắm!",
+  "oxName": "Sửu · Trâu",
+  "oxSick": "Trâu cần nghỉ chân. Sang tháng mới mình lại ra đồng nhé.",
+  "oxPanic": "Trâu giật mình! Mình qua khỏi vạch chi tiêu hôm nay rồi.",
+  "oxHappy": "Trâu chào bạn! Mình đi chậm, ghi từng khoản nhé.",
+  "oxCalm": "Bước nào chắc bước đó. Hôm nay chi tiêu vừa sức!",
+  "tigerName": "Dần · Hổ",
+  "tigerSick": "Hổ con lấm bùn rồi. Qua tháng mới mình lại sạch móng.",
+  "tigerPanic": "Gầm nhẹ thôi: mình đã vượt hạn mức ngày rồi!",
+  "tigerHappy": "Gừ gừ chào bạn! Mình lần theo dấu chi tiêu nào.",
+  "tigerCalm": "Hổ thu móng đi dạo. Hạn mức hôm nay vẫn ổn.",
+  "catName": "Mão · Mèo",
+  "catSick": "Mèo làm rối cuộn len rồi. Tháng mới mình gỡ lại nha.",
+  "catPanic": "Meo! Hạn mức ngày lăn khỏi tầm chân rồi!",
+  "catHappy": "Meo chào bạn! Mình ghi sổ rồi cùng nằm nắng nhé.",
+  "catCalm": "Mèo rừ rừ. Chi tiêu hôm nay vẫn gọn gàng.",
+  "dragonName": "Thìn · Rồng",
+  "dragonSick": "Rồng hết sức phun lửa. Qua tháng mới mình lại bay!",
+  "dragonPanic": "Ui, mình bay quá vạch hạn mức ngày rồi!",
+  "dragonHappy": "Rồng vẫy cánh chào bạn. Cùng ghi lại từng khoản nào!",
+  "dragonCalm": "Hôm nay Rồng lượn êm. Chi tiêu vẫn trong tầm nhé.",
+  "snakeName": "Tỵ · Rắn",
+  "snakeSick": "Rắn cuộn mình nghỉ. Sang tháng mới mình lại bò tiếp.",
+  "snakePanic": "Xì! Mình trườn qua khỏi hạn mức hôm nay rồi!",
+  "snakeHappy": "Xì xì chào bạn! Mình xếp các khoản chi cho gọn nào.",
+  "snakeCalm": "Rắn nằm phơi nắng. Hạn mức ngày vẫn ổn.",
+  "horseName": "Ngọ · Ngựa",
+  "horseSick": "Ngựa lấm bùn rồi. Tháng mới mình lại chạy trên đường khô.",
+  "horsePanic": "Hí! Mình phi quá hạn mức ngày rồi!",
+  "horseHappy": "Hí chào bạn! Mình khởi động bằng một khoản chi nhé.",
+  "horseCalm": "Ngựa đi nước kiệu. Chi tiêu hôm nay đều nhịp.",
+  "goatName": "Mùi · Dê",
+  "goatSick": "Dê cần nghỉ ở sườn đồi. Sang tháng mới mình leo tiếp.",
+  "goatPanic": "Be be! Mình nhảy qua vạch hạn mức ngày mất rồi!",
+  "goatHappy": "Dê gật đầu chào bạn. Mình ghi từng khoản một nhé.",
+  "goatCalm": "Dê gặm cỏ thong thả. Hôm nay vẫn trong hạn mức.",
+  "monkeyName": "Thân · Khỉ",
+  "monkeySick": "Khỉ lấm lem mất rồi. Sang tháng mới mình lại chuyền cành.",
+  "monkeyPanic": "Ối! Mình vung tay quá hạn mức hôm nay rồi!",
+  "monkeyHappy": "Khỉ đu cành chào bạn! Ghi chi tiêu cùng mình nào.",
+  "monkeyCalm": "Hôm nay Khỉ chia chuối vừa đủ. Chi tiêu ổn cả!",
+  "roosterName": "Dậu · Gà",
+  "roosterSick": "Gà xù lông rồi. Tháng mới mình lại gáy to nhé.",
+  "roosterPanic": "Ò ó o! Hôm nay mình đã vượt hạn mức rồi!",
+  "roosterHappy": "Ò ó o, chào bạn! Mình mở sổ ghi khoản chi nào.",
+  "roosterCalm": "Gà rỉa lông thong thả. Chi tiêu hôm nay vẫn ổn.",
+  "dogName": "Tuất · Cún",
+  "dogSick": "Cún ốm và lấm lem rồi… Sang tháng mới Cún sẽ khỏe lại nha!",
+  "dogPanic": "Gâu! Hôm nay mình vượt hạn mức ngày rồi!",
+  "dogHappy": "Cún vẫy đuôi chào bạn! Hôm nay ghi chi tiêu cùng mình nhé.",
+  "dogCalm": "Cún nằm ngoan. Hôm nay chi tiêu rất chuẩn!",
+  "pigName": "Hợi · Heo",
+  "pigSick": "Heo lấm bùn rồi. Sang tháng mới mình lại dành dụm nhé.",
+  "pigPanic": "Ụt ịt! Mình vượt hạn mức ngày mất rồi!",
+  "pigHappy": "Ụt ịt chào bạn! Mình ghi một khoản nhỏ vào sổ nhé.",
+  "pigCalm": "Heo nằm lim dim. Hôm nay chi tiêu vừa đủ!",
+  "privacySection1Title": "Dữ liệu lưu trên thiết bị",
+  "privacySection1Body": "Ví Nhỏ (com.tlmobile.socun) giúp bạn ghi và xem lại chi tiêu. Bạn có thể dùng app mà không cần tạo tài khoản. Khoản chi, ghi chú, ngày, danh mục, ảnh hóa đơn, hạn mức, nhắc nhở, tùy chọn của sổ và dấu cảm ơn khi ủng hộ được lưu trên thiết bị. Ví Nhỏ không có máy chủ để nhận hoặc đồng bộ các dữ liệu này, không có quảng cáo và không dùng dữ liệu chi tiêu để theo dõi bạn.",
+  "privacySection2Title": "Ảnh hóa đơn và quyền truy cập",
+  "privacySection2Body": "Khi bạn chọn Chụp hóa đơn hoặc Thư viện, app mở camera hoặc trình chọn ảnh của Android để nhận ảnh bạn chọn. ML Kit nhận dạng chữ ngay trên thiết bị. Ví Nhỏ không gửi ảnh hay kết quả nhận dạng lên máy chủ. Khi bạn lưu khoản chi kèm ảnh, app giữ một bản ảnh trong bộ nhớ riêng. Khi bạn cấp quyền thông báo, app dùng quyền đó để hiển thị nhắc nhở bạn đã bật. Nếu ghim tiện ích, tên sổ, tổng chi hôm nay và hạn mức có thể xuất hiện trên màn hình chính.",
+  "privacySection3Title": "Sao lưu, lưu giữ và xóa dữ liệu",
+  "privacySection3Body": "Dữ liệu ở trong app cho đến khi bạn xóa từng mục, khôi phục dữ liệu từ một bản sao lưu, xóa dữ liệu ứng dụng trong cài đặt Android hoặc gỡ app. Tệp sao lưu JSON có thể chứa ghi chú, ảnh hóa đơn và cài đặt. App chỉ tạo hoặc đọc tệp khi bạn yêu cầu và chọn vị trí. Nếu bạn chọn một dịch vụ lưu trữ đám mây, tệp sẽ chịu chính sách của dịch vụ đó. Các bản sao đã xuất và ảnh gốc trong thư viện do bạn quản lý và có thể được xóa riêng.",
+  "privacySection4Title": "Ủng hộ qua Google Play",
+  "privacySection4Body": "Ủng hộ là tự nguyện. Nếu bạn chọn ủng hộ, Google Play xử lý thanh toán và cung cấp trạng thái giao dịch cho app để xác nhận và lưu dấu cảm ơn trên thiết bị. Ví Nhỏ không nhận hoặc lưu số thẻ. Google xử lý thông tin tài khoản và thanh toán theo chính sách quyền riêng tư của Google.",
+  "privacySection5Title": "Liên hệ",
+  "privacySection5Body": "Nếu có câu hỏi về quyền riêng tư hoặc cần hỗ trợ xóa dữ liệu, bạn có thể gửi email cho Ví Nhỏ. Nội dung và địa chỉ email bạn tự cung cấp được dùng để trả lời và xử lý yêu cầu của bạn.",
+  "languageVietnamese": "Tiếng Việt",
+  "languageEnglish": "English",
+  "dataAndSupport": "Dữ liệu & Hỗ trợ",
+  "zodiacCompanion": "Chọn bạn đồng hành",
+  "zodiacThemeColors": "Màu giao diện",
+  "supportOptions": "Xem các gói ủng hộ"
+}

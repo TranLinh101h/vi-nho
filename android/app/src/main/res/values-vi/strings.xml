@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Ví Nhỏ</string>
+    <string name="widget_empty">Hôm nay bạn chưa ghi khoản nào!</string>
+    <string name="widget_urgent">Đến giờ ghi chi rồi! Hôm nay bạn chưa ghi khoản nào.</string>
+    <string name="widget_unlimited">Không giới hạn</string>
+    <string name="widget_add">+ Ghi ngay</string>
+    <string name="widget_add_description">Thêm khoản chi</string>
+</resources>

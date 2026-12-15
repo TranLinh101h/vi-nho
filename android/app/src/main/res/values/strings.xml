@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TinyWallet</string>
+    <string name="widget_empty">No expenses logged today!</string>
+    <string name="widget_urgent">Time to log your spending! You haven’t logged any expenses today.</string>
+    <string name="widget_unlimited">No limit</string>
+    <string name="widget_add">+ Log now</string>
+    <string name="widget_add_description">Add expense</string>
+</resources>

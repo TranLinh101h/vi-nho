@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ví Cún — Trang Chủ &amp; Lịch</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary": "#743523",
+            "on-surface": "#1e1b16",
+            "inverse-surface": "#33302a",
+            "surface-tint": "#904b37",
+            "on-tertiary-container": "#d0ddcc",
+            "surface-dim": "#dfd9d0",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed": "#3a0a01",
+            "surface": "#fff8f0",
+            "secondary-container": "#f8d9cc",
+            "tertiary-container": "#566255",
+            "outline": "#86736e",
+            "tertiary-fixed": "#d9e6d5",
+            "inverse-on-surface": "#f7f0e7",
+            "on-tertiary-fixed-variant": "#3e4a3d",
+            "primary-fixed-dim": "#ffb5a0",
+            "secondary-fixed": "#fbdccf",
+            "background": "#fff8f0",
+            "error": "#ba1a1a",
+            "surface-container-highest": "#e8e2d9",
+            "on-error-container": "#93000a",
+            "secondary": "#70594f",
+            "on-secondary-fixed-variant": "#574239",
+            "primary-fixed": "#ffdbd1",
+            "on-background": "#1e1b16",
+            "on-error": "#ffffff",
+            "on-surface-variant": "#54433f",
+            "on-secondary-fixed": "#281810",
+            "surface-variant": "#e8e2d9",
+            "tertiary-fixed-dim": "#bdcaba",
+            "on-primary-fixed-variant": "#733422",
+            "outline-variant": "#d9c1bb",
+            "inverse-primary": "#ffb5a0",
+            "on-primary-container": "#ffcfc2",
+            "surface-bright": "#fff8f0",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed": "#131e14",
+            "on-secondary": "#ffffff",
+            "surface-container": "#f4ede4",
+            "surface-container-high": "#eee7de",
+            "tertiary": "#3f4a3e",
+            "primary-container": "#914c38",
+            "surface-container-low": "#f9f3ea",
+            "surface-container-lowest": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-secondary-container": "#755e53",
+            "secondary-fixed-dim": "#dec0b4"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "title-lg": ["Be Vietnam Pro"],
+            "headline-sm": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-lg": ["Be Vietnam Pro"],
+            "body-sm": ["Be Vietnam Pro"],
+            "headline-md": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"],
+            "label-lg": ["Be Vietnam Pro"],
+            "label-md": ["Be Vietnam Pro"],
+            "display-lg": ["Be Vietnam Pro"],
+            "label-sm": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "title-lg": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+            "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background-color: #fff8f0;
+      color: #1e1b16;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .warm-border {
+      border: 1px solid rgba(110, 93, 83, 0.14);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col items-center">
+<!-- App Shell Container (Mobile-first 390-480px centered) -->
+<div class="w-full max-w-[480px] min-h-screen flex flex-col bg-surface relative pb-28">
+<!-- TopAppBar: Cực gọn theo yêu cầu -->
+<header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm flex justify-between items-center w-full px-5 py-3">
+<!-- Left: Icon tròn chú Cún Corgi + tên sổ "Ví Cún" -->
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container warm-border overflow-hidden flex items-center justify-center shrink-0">
+<img class="w-full h-full object-cover" data-alt="A cute 2D chibi Corgi dog face icon with warm orange-brown fur, cream cheeks, and a happy gentle smile, centered inside a soft peach cream circular badge. Clean flat vector illustration style matching a cozy warm cream and terracotta Vietnamese personal finance mobile app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAUpbKiq-JdT0hvx0RumaZMHd2ym_xyrGAA4Lg3gD-FGcs9_ZY9OlUcjGTUYAZpErRGl-bUa9CUIVxI8O7rZwzfU657dGtgqZ7EeeoKsHQT9b953K3KPMvJJxI-cewBXdH6LC5vN5BoGgqZ3A30E8Plis8g0xlk4IoQG6mX2_O_jmJVHzSZFKnE03LjHdg62SaJ9mRoHFVUvXZQSXyV3za1Zls8W-4rQOwXYaJdXl5"/>
+</div>
+<h1 class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">Ví Cún</h1>
+</div>
+<!-- Right: Duy nhất 1 icon Cài đặt tròn gọn gàng, KHÔNG kèm chữ -->
+<button aria-label="Cài đặt" class="w-11 h-11 rounded-full bg-surface-container-lowest warm-border flex items-center justify-center text-on-surface-variant hover:bg-surface-container active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[22px]">settings</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-5 space-y-4">
+<!-- 1. Mascot Cún Corgi & 2 Thanh Tiến Độ Hạn Mức -->
+<section class="bg-surface-container-lowest rounded-2xl warm-border p-4">
+<div class="flex items-center gap-3.5 mb-4">
+<div class="w-20 h-20 rounded-2xl bg-surface-container-low warm-border overflow-hidden shrink-0 flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A cute 2D chibi Corgi dog wearing round glasses, happily hugging a pastel pink piggy bank with a calm and reassured expression. Soft warm cream background, cozy flat illustration style with terracotta and sage green accents, clean lines, high-key soft lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBad0hQxVtPEqZ3-8jhbvGK-tMy7OtfFIPgtjuVu9o2C19IinYQiSSbOCZeMlIoTzxuz20XVP6HtPm8BYVqk-QtLukqr2hvgpc4Bhvdshog9t_5d1448cRIQ4m9vVk459q0zs3CpkqE_qG-fqfakAN5heIoLYDjGEfgoeF0fLKLXQ1i4pqtzw5h1c8K6LSHBXw6y5lxy35UMg2dIPVRro0ia9tnvCdNGkoHDmmYI-DN"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm mb-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+              Chi tiêu an toàn
+            </span>
+<p class="font-body-md text-body-md text-on-surface font-medium leading-snug">
+              Cún thấy bạn đang giữ nhịp rất tốt hôm nay!
+            </p>
+</div>
+</div>
+<!-- 2 Thanh tiến độ hạn mức -->
+<div class="space-y-3">
+<!-- Hạn mức ngày -->
+<div>
+<div class="flex justify-between items-baseline mb-1.5">
+<span class="font-label-md text-label-md text-on-surface-variant">Hạn mức ngày</span>
+<span class="font-label-md text-label-md text-on-surface tabular-nums">
+                185.000 <span class="text-on-surface-variant font-normal">/ 200.000 ₫</span>
+</span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-secondary-container/40 overflow-hidden">
+<div class="h-full rounded-full bg-primary-container transition-all duration-500" style="width: 92.5%;"></div>
+</div>
+</div>
+<!-- Hạn mức tháng -->
+<div>
+<div class="flex justify-between items-baseline mb-1.5">
+<span class="font-label-md text-label-md text-on-surface-variant">Hạn mức tháng</span>
+<span class="font-label-md text-label-md text-on-surface tabular-nums">
+                2.685.000 <span class="text-on-surface-variant font-normal">/ 5.000.000 ₫</span>
+</span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-tertiary-fixed/50 overflow-hidden">
+<div class="h-full rounded-full bg-tertiary transition-all duration-500" style="width: 53.7%;"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. 2 Thẻ Tổng Chi -->
+<section class="grid grid-cols-2 gap-3">
+<div class="bg-surface-container-lowest rounded-2xl warm-border p-3.5 flex flex-col justify-between">
+<div class="flex items-center gap-1.5 text-on-surface-variant mb-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">today</span>
+<span class="font-label-sm text-label-sm">Chi ngày đã chọn</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface tabular-nums font-bold">185.000 ₫</p>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl warm-border p-3.5 flex flex-col justify-between">
+<div class="flex items-center gap-1.5 text-on-surface-variant mb-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">calendar_month</span>
+<span class="font-label-sm text-label-sm">Chi tháng đang xem</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface tabular-nums font-bold">2.685.000 ₫</p>
+</div>
+</section>
+<!-- 3. Hàng nút thao tác -->
+<section class="grid grid-cols-2 gap-3">
+<button class="min-h-[44px] rounded-2xl bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-1.5 px-4 py-2.5 active:scale-[0.98] transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Thêm khoản chi</span>
+</button>
+<button class="min-h-[44px] rounded-2xl bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg flex items-center justify-center gap-1.5 px-4 py-2.5 active:scale-[0.98] transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+<span>Quét hóa đơn</span>
+</button>
+</section>
+<!-- 4. Lịch tháng 11, 2026 (Bắt đầu từ Thứ Hai T2–CN) -->
+<section class="bg-surface-container-lowest rounded-2xl warm-border p-4">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-1">
+<button aria-label="Tháng trước" class="w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<h2 class="font-title-lg text-title-lg text-on-surface px-1">Tháng 11, 2026</h2>
+<button aria-label="Tháng sau" class="w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+<button class="min-h-[36px] px-3 py-1 rounded-full bg-surface-container text-primary font-label-md text-label-md hover:bg-secondary-container/60 active:scale-95 transition-all" id="btn-today" type="button">
+            Hôm nay
+          </button>
+</div>
+<!-- Header T2 - CN -->
+<div class="grid grid-cols-7 text-center mb-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">T2</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">T3</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">T4</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">T5</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">T6</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant py-1">T7</span>
+<span class="font-label-sm text-label-sm text-primary py-1">CN</span>
+</div>
+<!-- Grid ngày tháng 11/2026 (1/11/2026 là Chủ Nhật -> 6 ô trống đầu) -->
+<div class="grid grid-cols-7 gap-y-1 text-center" id="calendar-grid">
+<!-- 6 empty cells for T2..T7 -->
+<div class="h-11"></div>
+<div class="h-11"></div>
+<div class="h-11"></div>
+<div class="h-11"></div>
+<div class="h-11"></div>
+<div class="h-11"></div>
+<!-- Days 1 to 30 -->
+<!-- Day 1 (CN) -->
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="1" type="button">
+<span class="font-body-sm text-body-sm">1</span>
+<span class="w-1 h-1 rounded-full bg-primary-container mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="2" type="button">
+<span class="font-body-sm text-body-sm">2</span>
+<span class="w-1 h-1 rounded-full bg-primary-container mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="3" type="button">
+<span class="font-body-sm text-body-sm">3</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="4" type="button">
+<span class="font-body-sm text-body-sm">4</span>
+<span class="w-1 h-1 rounded-full bg-primary-container mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="5" type="button">
+<span class="font-body-sm text-body-sm">5</span>
+<span class="w-1 h-1 rounded-full bg-primary-container mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="6" type="button">
+<span class="font-body-sm text-body-sm">6</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="7" type="button">
+<span class="font-body-sm text-body-sm">7</span>
+<span class="w-1 h-1 rounded-full bg-primary-container mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="8" type="button">
+<span class="font-body-sm text-body-sm">8</span>
+<span class="w-1 h-1 rounded-full bg-primary-container mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="9" type="button">
+<span class="font-body-sm text-body-sm">9</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="10" type="button">
+<span class="font-body-sm text-body-sm">10</span>
+<span class="w-1 h-1 rounded-full bg-primary-container mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="11" type="button">
+<span class="font-body-sm text-body-sm">11</span>
+<span class="w-1 h-1 rounded-full bg-primary-container mt-0.5"></span>
+</button>
+<!-- Selected Day: 12 -->
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl bg-primary-container text-on-primary font-semibold transition-all" data-day="12" type="button">
+<span class="font-body-sm text-body-sm font-semibold">12</span>
+<span class="w-1 h-1 rounded-full bg-on-primary mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="13" type="button">
+<span class="font-body-sm text-body-sm">13</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="14" type="button">
+<span class="font-body-sm text-body-sm">14</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="15" type="button">
+<span class="font-body-sm text-body-sm">15</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="16" type="button">
+<span class="font-body-sm text-body-sm">16</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="17" type="button">
+<span class="font-body-sm text-body-sm">17</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="18" type="button">
+<span class="font-body-sm text-body-sm">18</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="19" type="button">
+<span class="font-body-sm text-body-sm">19</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="20" type="button">
+<span class="font-body-sm text-body-sm">20</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="21" type="button">
+<span class="font-body-sm text-body-sm">21</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="22" type="button">
+<span class="font-body-sm text-body-sm">22</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="23" type="button">
+<span class="font-body-sm text-body-sm">23</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="24" type="button">
+<span class="font-body-sm text-body-sm">24</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="25" type="button">
+<span class="font-body-sm text-body-sm">25</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="26" type="button">
+<span class="font-body-sm text-body-sm">26</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="27" type="button">
+<span class="font-body-sm text-body-sm">27</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="28" type="button">
+<span class="font-body-sm text-body-sm">28</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="29" type="button">
+<span class="font-body-sm text-body-sm">29</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+<button class="calendar-day h-11 flex flex-col items-center justify-center rounded-xl text-on-surface hover:bg-surface-container transition-all" data-day="30" type="button">
+<span class="font-body-sm text-body-sm">30</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-0.5"></span>
+</button>
+</div>
+</section>
+<!-- 5. Danh sách chi tiêu trong ngày -->
+<section class="bg-surface-container-lowest rounded-2xl warm-border p-4">
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-title-lg text-title-lg text-on-surface" id="expense-day-title">Chi tiêu ngày 12/11</h3>
+<span class="font-label-md text-label-md text-primary tabular-nums">3 khoản</span>
+</div>
+<div class="divide-y divide-outline-variant/40">
+<!-- Row 1 -->
+<div class="min-h-[52px] py-2.5 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">local_cafe</span>
+</div>
+<div class="min-w-0">
+<p class="font-body-md text-body-md text-on-surface font-medium truncate">Cà phê sữa đá sáng</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">08:15 • Ăn uống</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface tabular-nums shrink-0">-35.000 ₫</span>
+</div>
+<!-- Row 2 -->
+<div class="min-h-[52px] py-2.5 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-[20px]">lunch_dining</span>
+</div>
+<div class="min-w-0">
+<p class="font-body-md text-body-md text-on-surface font-medium truncate">Cơm trưa văn phòng</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">12:10 • Ăn uống</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface tabular-nums shrink-0">-65.000 ₫</span>
+</div>
+<!-- Row 3 -->
+<div class="min-h-[52px] py-2.5 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+</div>
+<div class="min-w-0">
+<p class="font-body-md text-body-md text-on-surface font-medium truncate">Mua đồ dùng cá nhân</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">17:40 • Mua sắm</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface tabular-nums shrink-0">-85.000 ₫</span>
+</div>
+</div>
+</section>
+<!-- 6. Khu vực Sự kiện & Nhắc nhở -->
+<section class="bg-surface-container-lowest rounded-2xl warm-border p-4">
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-title-lg text-title-lg text-on-surface">Sự kiện &amp; Nhắc nhở</h3>
+<button class="font-label-md text-label-md text-primary hover:underline" type="button">Xem tất cả</button>
+</div>
+<div class="space-y-2.5">
+<div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-surface-container-low warm-border">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">cake</span>
+</div>
+<div class="min-w-0">
+<p class="font-body-md text-body-md text-on-surface font-medium truncate">Sinh nhật Mẹ</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">18/11/2026</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shrink-0">
+              Còn 6 ngày
+            </span>
+</div>
+<div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-surface-container-low warm-border">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</div>
+<div class="min-w-0">
+<p class="font-body-md text-body-md text-on-surface font-medium truncate">Đóng tiền điện tháng 11</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">20/11/2026</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm shrink-0">
+              Còn 8 ngày
+            </span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar: 3 tab (Lịch, Tổng kết, Nhắc nhở) -->
+<nav aria-label="Điều hướng chính" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] z-50 bg-surface dark:bg-inverse-surface flex justify-around items-center px-5 py-2.5">
+<!-- Active Tab: Lịch -->
+<button class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-2xl px-4 py-2 active:scale-[0.98] transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<span class="font-label-sm text-label-sm mt-0.5">Lịch</span>
+</button>
+<!-- Inactive Tab: Tổng kết -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-2 rounded-2xl hover:bg-surface-container dark:hover:bg-inverse-surface hover:text-on-surface dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[22px]">bar_chart</span>
+<span class="font-label-sm text-label-sm mt-0.5">Tổng kết</span>
+</button>
+<!-- Inactive Tab: Nhắc nhở -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-2 rounded-2xl hover:bg-surface-container dark:hover:bg-inverse-surface hover:text-on-surface dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+<span class="font-label-sm text-label-sm mt-0.5">Nhắc nhở</span>
+</button>
+</nav>
+</div>
+<script>
+    (function () {
+      const dayButtons = document.querySelectorAll('.calendar-day');
+      const expenseTitle = document.getElementById('expense-day-title');
+      const btnToday = document.getElementById('btn-today');
+
+      function selectDay(day) {
+        dayButtons.forEach((btn) => {
+          const isTarget = btn.getAttribute('data-day') === String(day);
+          const numSpan = btn.querySelector('span:first-child');
+          const dotSpan = btn.querySelector('span:last-child');
+          if (isTarget) {
+            btn.classList.add('bg-primary-container', 'text-on-primary', 'font-semibold');
+            btn.classList.remove('text-on-surface', 'hover:bg-surface-container');
+            if (numSpan) numSpan.classList.add('font-semibold');
+            if (dotSpan && !dotSpan.classList.contains('bg-transparent')) {
+              dotSpan.classList.remove('bg-primary-container');
+              dotSpan.classList.add('bg-on-primary');
+            }
+          } else {
+            btn.classList.remove('bg-primary-container', 'text-on-primary', 'font-semibold');
+            btn.classList.add('text-on-surface', 'hover:bg-surface-container');
+            if (numSpan) numSpan.classList.remove('font-semibold');
+            if (dotSpan && !dotSpan.classList.contains('bg-transparent')) {
+              dotSpan.classList.remove('bg-on-primary');
+              dotSpan.classList.add('bg-primary-container');
+            }
+          }
+        });
+        if (expenseTitle) {
+          expenseTitle.textContent = `Chi tiêu ngày ${day}/11`;
+        }
+      }
+
+      dayButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectDay(btn.getAttribute('data-day'));
+        });
+      });
+
+      if (btnToday) {
+        btnToday.addEventListener('click', () => {
+          selectDay('12');
+        });
+      }
+    })();
+  </script>
+</body></html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Sổ Cún - Thêm khoản chi</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-bright": "#fff8f0",
+            "secondary-fixed": "#fbdccf",
+            "outline": "#86736e",
+            "tertiary-fixed-dim": "#bdcaba",
+            "secondary-fixed-dim": "#dec0b4",
+            "error": "#ba1a1a",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#574239",
+            "primary-fixed": "#ffdbd1",
+            "tertiary-fixed": "#d9e6d5",
+            "on-primary": "#ffffff",
+            "on-primary-container": "#ffcfc2",
+            "primary": "#743523",
+            "inverse-surface": "#33302a",
+            "secondary-container": "#f8d9cc",
+            "outline-variant": "#d9c1bb",
+            "on-tertiary-fixed-variant": "#3e4a3d",
+            "tertiary": "#3f4a3e",
+            "on-primary-fixed-variant": "#733422",
+            "on-surface": "#1e1b16",
+            "surface-variant": "#e8e2d9",
+            "primary-container": "#914c38",
+            "surface-dim": "#dfd9d0",
+            "surface-container-lowest": "#ffffff",
+            "secondary": "#70594f",
+            "on-tertiary-container": "#d0ddcc",
+            "on-secondary": "#ffffff",
+            "primary-fixed-dim": "#ffb5a0",
+            "surface-container-low": "#f9f3ea",
+            "surface-tint": "#904b37",
+            "on-error": "#ffffff",
+            "on-background": "#1e1b16",
+            "inverse-primary": "#ffb5a0",
+            "on-surface-variant": "#54433f",
+            "inverse-on-surface": "#f7f0e7",
+            "on-primary-fixed": "#3a0a01",
+            "on-tertiary": "#ffffff",
+            "on-secondary-container": "#755e53",
+            "background": "#fff8f0",
+            "surface-container-highest": "#e8e2d9",
+            "error-container": "#ffdad6",
+            "surface-container-high": "#eee7de",
+            "tertiary-container": "#566255",
+            "surface-container": "#f4ede4",
+            "on-tertiary-fixed": "#131e14",
+            "surface": "#fff8f0",
+            "on-secondary-fixed": "#281810"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1.25rem",
+            "gutter": "1rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "title-lg": ["Be Vietnam Pro"],
+            "headline-md": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "label-md": ["Be Vietnam Pro"],
+            "headline-sm": ["Be Vietnam Pro"],
+            "label-sm": ["Be Vietnam Pro"],
+            "headline-lg": ["Be Vietnam Pro"],
+            "body-sm": ["Be Vietnam Pro"],
+            "label-lg": ["Be Vietnam Pro"],
+            "display-lg": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "title-lg": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+            "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-highest font-body-md text-on-surface antialiased flex justify-center min-h-screen">
+<!-- Mobile Viewport Container (390x844pt) -->
+<div class="relative w-full max-w-[390px] h-[844px] bg-surface overflow-hidden shadow-2xl flex flex-col">
+<!-- Dimmed Background: Home Screen Preview -->
+<div class="absolute inset-0 flex flex-col pointer-events-none select-none opacity-60">
+<!-- TopAppBar -->
+<header class="bg-surface flex justify-between items-center w-full px-5 py-3">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">pets</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Sổ Cún</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary font-semibold">Mục tiêu</span>
+</header>
+<!-- Mock Home Content -->
+<div class="px-5 pt-2 space-y-4">
+<div class="bg-surface-container-lowest rounded-2xl p-4 border border-outline-variant/40">
+<p class="font-label-md text-label-md text-on-surface-variant">Chi tiêu hôm nay</p>
+<p class="font-display-lg text-display-lg text-on-surface tabular-nums mt-1">185.000 ₫</p>
+<div class="w-full h-2 bg-surface-container rounded-full mt-3 overflow-hidden">
+<div class="w-1/2 h-full bg-tertiary rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Dimmed Backdrop Overlay -->
+<div class="absolute inset-0 bg-inverse-surface/45 backdrop-blur-[1px] z-10"></div>
+<!-- Bottom Sheet Container -->
+<main class="relative z-20 mt-auto w-full bg-surface-container-lowest rounded-t-[24px] shadow-[0_-8px_24px_rgba(53,41,33,0.12)] flex flex-col max-h-[808px]">
+<!-- Drag Handle & Header -->
+<div class="pt-2.5 pb-2 px-5 flex flex-col items-center shrink-0">
+<div class="w-10 h-1 rounded-full bg-outline-variant/70 mb-2.5"></div>
+<div class="w-full flex items-center justify-between">
+<div class="w-11"></div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface font-bold">Thêm khoản chi</h1>
+<button aria-label="Đóng" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[22px]">close</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Form Content -->
+<div class="px-5 space-y-3 overflow-y-auto no-scrollbar pb-3">
+<!-- 1. Top Quick-Method Selector Row (3 pills) -->
+<div aria-label="Phương thức nhập" class="grid grid-cols-3 gap-2" role="tablist">
+<button class="method-pill min-h-[44px] px-2 rounded-full border border-outline-variant/50 bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1 transition-all active:scale-95" onclick="selectMethod(this)" type="button">
+<span>Nhập tay</span>
+</button>
+<button class="method-pill min-h-[44px] px-2 rounded-full bg-secondary-container text-on-secondary-fixed font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm transition-all active:scale-95" onclick="selectMethod(this)" type="button">
+<span>📷</span>
+<span class="truncate">Chụp hóa đơn</span>
+</button>
+<button class="method-pill min-h-[44px] px-2 rounded-full border border-outline-variant/50 bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1 transition-all active:scale-95" onclick="selectMethod(this)" type="button">
+<span>🖼️</span>
+<span class="truncate">Chọn ảnh từ máy</span>
+</button>
+</div>
+<!-- 2. OCR Scanned Receipt Result Section -->
+<div class="flex items-stretch gap-3 bg-tertiary-fixed/85 border border-tertiary-fixed-dim/50 rounded-2xl p-2.5">
+<div class="w-14 h-16 rounded-xl overflow-hidden shrink-0 border border-outline-variant/40 bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="A neat close-up photograph of a printed Vietnamese coffee shop and lunch paper receipt resting on a warm cream wooden table. Soft natural daylight illuminates the crisp black thermal ink text showing itemized food and drink prices in VND, matching a calm, minimalist, cozy light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6E6_z6oHVyIE487haJUUzE6w7VZdXxq90M11-tVk9Wp64aeCsAO9iAwXdsZbiOq86F-0HXRCJgpWVgigyG4LAsiiNgVJUoC-PmNKIRzpuOB-r5Pc3oeaZStvgzODR3Qx-XQNHciQ51Y5_WnW77JNAf3H6uR2ACe46avdEEKlQsu0KSV9IxP95aUleP9kKQTrOLIHBSbWZ3EH0JL6rpsGUOJEteCAhqmV30VivHtB6"/>
+</div>
+<div class="flex-1 flex flex-col justify-center">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md text-label-md text-on-tertiary-fixed">Quét hóa đơn thành công</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-tertiary-fixed-variant leading-snug">
+              Cún đã đọc hóa đơn: <strong class="font-semibold text-on-tertiary-fixed tabular-nums">65.000 ₫</strong> • Ăn uống <span class="text-on-tertiary-fixed-variant/80">(Kiểm tra lại trước khi lưu)</span>
+</p>
+</div>
+</div>
+<!-- 3. Horizontal Scrollable Category Icon Tray -->
+<div aria-label="Danh mục chi tiêu" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
+<button class="cat-chip shrink-0 min-h-[44px] px-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95" onclick="selectCategory(this, 'Tiền trọ', 'home')" type="button">
+<span class="material-symbols-outlined text-[18px]">home</span>
+<span>Tiền trọ</span>
+</button>
+<button class="cat-chip shrink-0 min-h-[44px] px-3 rounded-full bg-secondary-container text-on-secondary-fixed font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95" onclick="selectCategory(this, 'Ăn uống', 'restaurant')" type="button">
+<span class="material-symbols-outlined text-[18px]">restaurant</span>
+<span>Ăn uống</span>
+</button>
+<button class="cat-chip shrink-0 min-h-[44px] px-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95" onclick="selectCategory(this, 'Mua sắm', 'shopping_bag')" type="button">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>Mua sắm</span>
+</button>
+<button class="cat-chip shrink-0 min-h-[44px] px-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95" onclick="selectCategory(this, 'Đi lại', 'directions_bike')" type="button">
+<span class="material-symbols-outlined text-[18px]">directions_bike</span>
+<span>Đi lại</span>
+</button>
+<button class="cat-chip shrink-0 min-h-[44px] px-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95" onclick="selectCategory(this, 'Hóa đơn', 'receipt_long')" type="button">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+<span>Hóa đơn</span>
+</button>
+<button class="cat-chip shrink-0 min-h-[44px] px-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95" onclick="selectCategory(this, 'Sức khỏe', 'favorite')" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+<span>Sức khỏe</span>
+</button>
+<button class="cat-chip shrink-0 min-h-[44px] px-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95" onclick="selectCategory(this, 'Giải trí', 'sports_esports')" type="button">
+<span class="material-symbols-outlined text-[18px]">sports_esports</span>
+<span>Giải trí</span>
+</button>
+<button class="cat-chip shrink-0 min-h-[44px] px-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95" onclick="selectCategory(this, 'Khác', 'category')" type="button">
+<span class="material-symbols-outlined text-[18px]">category</span>
+<span>Khác</span>
+</button>
+<button class="shrink-0 min-h-[44px] px-3 rounded-full bg-surface-container text-primary font-label-md text-label-md flex items-center gap-1 transition-all active:scale-95" type="button">
+<span>Tất cả</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+<!-- 4. Large Amount Input Field -->
+<div class="flex items-center justify-between bg-surface rounded-2xl border border-outline-variant/50 px-3.5 py-2.5 min-h-[64px]">
+<div class="flex items-center gap-2.5">
+<div class="w-11 h-11 rounded-xl bg-secondary-container text-on-secondary-fixed flex items-center justify-center shrink-0" id="selected-cat-badge">
+<span class="material-symbols-outlined text-[22px]" id="selected-cat-icon">restaurant</span>
+</div>
+<span class="font-title-lg text-title-lg text-on-surface" id="selected-cat-label">Ăn uống</span>
+</div>
+<div class="text-right">
+<span class="font-headline-lg text-headline-lg text-primary tabular-nums tracking-tight" id="amount-display">65.000 ₫</span>
+</div>
+</div>
+<!-- 5. "Ghi chú" Text Input Field -->
+<div class="relative">
+<label class="sr-only" for="note-input">Ghi chú</label>
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant/60 rounded-2xl px-3.5 min-h-[48px] focus-within:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-[20px] text-outline mr-2.5">edit_note</span>
+<input class="w-full bg-transparent border-0 p-0 font-body-md text-body-md text-on-surface placeholder:text-outline focus:ring-0" id="note-input" placeholder="Ghi chú (VD: Cơm trưa văn phòng)" type="text" value="Cơm trưa văn phòng"/>
+</div>
+</div>
+<!-- 6. Primary Full-Width CTA Button -->
+<button class="w-full min-h-[48px] rounded-2xl bg-primary-container text-on-primary font-title-lg text-title-lg flex items-center justify-center gap-2 shadow-sm hover:opacity-95 active:scale-[0.99] transition-all" onclick="saveExpense()" type="button">
+<span class="material-symbols-outlined text-[20px]">check</span>
+<span>Lưu khoản chi</span>
+</button>
+</div>
+<!-- 7. Compact Custom Numeric Keypad -->
+<div class="bg-surface-container-low px-3 pt-2.5 pb-4 border-t border-outline-variant/30 shrink-0">
+<div class="grid grid-cols-3 gap-1.5">
+<button class="min-h-[44px] rounded-xl bg-surface-container-lowest border border-outline-variant/30 font-headline-sm text-headline-sm text-on-surface active:bg-secondary-container transition-colors" onclick="appendDigit('1')" type="button">1</button>
+<button class="min-h-[44px] rounded-xl bg-surface-container-lowest border border-outline-variant/30 font-headline-sm text-headline-sm text-on-surface active:bg-secondary-container transition-colors" onclick="appendDigit('2')" type="button">2</button>
+<button class="min-h-[44px] rounded-xl bg-surface-container-lowest border border-outline-variant/30 font-headline-sm text-headline-sm text-on-surface active:bg-secondary-container transition-colors" onclick="appendDigit('3')" type="button">3</button>
+<button class="min-h-[44px] rounded-xl bg-surface-container-lowest border border-outline-variant/30 font-headline-sm text-headline-sm text-on-surface active:bg-secondary-container transition-colors" onclick="appendDigit('4')" type="button">4</button>
+<button class="min-h-[44px] rounded-xl bg-surface-container-lowest border border-outline-variant/30 font-headline-sm text-headline-sm text-on-surface active:bg-secondary-container transition-colors" onclick="appendDigit('5')" type="button">5</button>
+<button class="min-h-[44px] rounded-xl bg-surface-container-lowest border border-outline-variant/30 font-headline-sm text-headline-sm text-on-surface active:bg-secondary-container transition-colors" onclick="appendDigit('6')" type="button">6</button>
+<button class="min-h-[44px] rounded-xl bg-surface-container-lowest border border-outline-variant/30 font-headline-sm text-headline-sm text-on-surface active:bg-secondary-container transition-colors" onclick="appendDigit('7')" type="button">7</button>
+<button class="min-h-[44px] rounded-xl bg-surface-container-lowest border border-outline-variant/30 font-headline-sm text-headline-sm text-on-surface active:bg-secondary-container transition-colors" onclick="appendDigit('8')" type="button">8</button>
+<button class="min-h-[44px] rounded-xl bg-surface-container-lowest border border-outline-variant/30 font-headline-sm text-headline-sm text-on-surface active:bg-secondary-container transition-colors" onclick="appendDigit('9')" type="button">9</button>
+<button class="min-h-[44px] rounded-xl bg-secondary-container/70 border border-outline-variant/30 font-title-lg text-title-lg text-on-secondary-fixed active:bg-secondary-container transition-colors" onclick="appendZeros()" type="button">.000</button>
+<button class="min-h-[44px] rounded-xl bg-surface-container-lowest border border-outline-variant/30 font-headline-sm text-headline-sm text-on-surface active:bg-secondary-container transition-colors" onclick="appendDigit('0')" type="button">0</button>
+<button aria-label="Xóa" class="min-h-[44px] rounded-xl bg-surface-container-high border border-outline-variant/30 flex items-center justify-center text-on-surface-variant active:bg-secondary-container transition-colors" onclick="backspaceDigit()" type="button">
+<span class="material-symbols-outlined text-[22px]">backspace</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+<script>
+    let rawAmount = "65000";
+
+    function formatVND(numStr) {
+      if (!numStr || numStr === "0") return "0 ₫";
+      return Number(numStr).toLocaleString("vi-VN") + " ₫";
+    }
+
+    function updateDisplay() {
+      document.getElementById("amount-display").textContent = formatVND(rawAmount);
+    }
+
+    function appendDigit(digit) {
+      if (rawAmount === "0") {
+        rawAmount = digit;
+      } else if (rawAmount.length < 10) {
+        rawAmount += digit;
+      }
+      updateDisplay();
+    }
+
+    function appendZeros() {
+      if (rawAmount !== "0" && rawAmount.length <= 7) {
+        rawAmount += "000";
+        updateDisplay();
+      }
+    }
+
+    function backspaceDigit() {
+      if (rawAmount.length <= 1) {
+        rawAmount = "0";
+      } else {
+        rawAmount = rawAmount.slice(0, -1);
+      }
+      updateDisplay();
+    }
+
+    function selectCategory(el, name, icon) {
+      document.querySelectorAll(".cat-chip").forEach(chip => {
+        chip.className = "cat-chip shrink-0 min-h-[44px] px-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95";
+      });
+      el.className = "cat-chip shrink-0 min-h-[44px] px-3 rounded-full bg-secondary-container text-on-secondary-fixed font-label-md text-label-md flex items-center gap-1.5 transition-all active:scale-95";
+      document.getElementById("selected-cat-icon").textContent = icon;
+      document.getElementById("selected-cat-label").textContent = name;
+    }
+
+    function selectMethod(el) {
+      document.querySelectorAll(".method-pill").forEach(pill => {
+        pill.className = "method-pill min-h-[44px] px-2 rounded-full border border-outline-variant/50 bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1 transition-all active:scale-95";
+      });
+      el.className = "method-pill min-h-[44px] px-2 rounded-full bg-secondary-container text-on-secondary-fixed font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm transition-all active:scale-95";
+    }
+
+    function saveExpense() {
+      const btn = event.currentTarget;
+      btn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check_circle</span><span>Đã lưu!</span>';
+      setTimeout(() => {
+        btn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check</span><span>Lưu khoản chi</span>';
+      }, 1200);
+    }
+  </script>
+</body></html>

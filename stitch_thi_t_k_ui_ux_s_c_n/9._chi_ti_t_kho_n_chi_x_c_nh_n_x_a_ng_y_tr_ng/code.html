@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sổ Cún - Thành phần &amp; Trạng thái bổ sung</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#54433f",
+            "tertiary-fixed": "#d9e6d5",
+            "on-background": "#1e1b16",
+            "surface-container": "#f4ede4",
+            "on-tertiary-fixed": "#131e14",
+            "inverse-on-surface": "#f7f0e7",
+            "on-secondary-fixed": "#281810",
+            "on-tertiary": "#ffffff",
+            "on-error": "#ffffff",
+            "on-secondary": "#ffffff",
+            "primary-fixed": "#ffdbd1",
+            "surface-container-low": "#f9f3ea",
+            "surface-tint": "#904b37",
+            "primary-container": "#914c38",
+            "inverse-primary": "#ffb5a0",
+            "tertiary-fixed-dim": "#bdcaba",
+            "on-primary-fixed-variant": "#733422",
+            "surface-variant": "#e8e2d9",
+            "outline-variant": "#d9c1bb",
+            "primary-fixed-dim": "#ffb5a0",
+            "error": "#ba1a1a",
+            "tertiary": "#3f4a3e",
+            "background": "#fff8f0",
+            "surface-container-highest": "#e8e2d9",
+            "surface-bright": "#fff8f0",
+            "on-tertiary-container": "#d0ddcc",
+            "secondary-fixed": "#fbdccf",
+            "on-error-container": "#93000a",
+            "on-secondary-container": "#755e53",
+            "outline": "#86736e",
+            "secondary-container": "#f8d9cc",
+            "surface-container-high": "#eee7de",
+            "on-secondary-fixed-variant": "#574239",
+            "surface-dim": "#dfd9d0",
+            "primary": "#743523",
+            "on-primary-fixed": "#3a0a01",
+            "on-tertiary-fixed-variant": "#3e4a3d",
+            "on-surface": "#1e1b16",
+            "surface": "#fff8f0",
+            "on-primary": "#ffffff",
+            "secondary-fixed-dim": "#dec0b4",
+            "tertiary-container": "#566255",
+            "error-container": "#ffdad6",
+            "on-primary-container": "#ffcfc2",
+            "secondary": "#70594f",
+            "surface-container-lowest": "#ffffff",
+            "inverse-surface": "#33302a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-sm": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"],
+            "display-lg": ["Be Vietnam Pro"],
+            "title-lg": ["Be Vietnam Pro"],
+            "label-md": ["Be Vietnam Pro"],
+            "label-lg": ["Be Vietnam Pro"],
+            "body-sm": ["Be Vietnam Pro"],
+            "headline-lg": ["Be Vietnam Pro"],
+            "headline-md": ["Be Vietnam Pro"],
+            "label-sm": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "title-lg": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-background min-h-screen flex justify-center">
+<div class="w-full max-w-[390px] bg-background min-h-screen flex flex-col relative pb-space-xl">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-inverse-surface flex justify-between items-center w-full px-5 py-3.5 sticky top-0 z-30">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="pets" data-weight="fill" style="font-variation-settings: 'FILL' 1;">pets</span>
+</div>
+<span class="text-headline-sm font-headline-sm font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">Sổ Cún</span>
+</div>
+<button class="text-primary dark:text-inverse-primary font-semibold text-label-lg font-label-lg px-3.5 py-2 rounded-full bg-secondary-container/60 hover:bg-surface-container active:scale-[0.98] transition-all duration-200 min-h-[44px] flex items-center" type="button">
+        Mục tiêu
+      </button>
+</header>
+<!-- Main Showcase Content -->
+<main class="px-margin flex flex-col gap-space-lg pt-2">
+<!-- Section 1: Bottom Sheet Chi tiết khoản chi -->
+<section aria-labelledby="section-bottom-sheet">
+<div class="flex items-center justify-between mb-2.5 px-1">
+<span class="text-label-md font-label-md text-on-surface-variant" id="section-bottom-sheet">1. Bottom Sheet Chi tiết khoản chi</span>
+<span class="text-label-sm font-label-sm text-outline bg-surface-container px-2.5 py-0.5 rounded-full">Overlay Sheet</span>
+</div>
+<div class="bg-surface-container-lowest rounded-[24px] border border-outline-variant/40 p-5 shadow-[0_8px_24px_rgba(53,41,33,0.08)] flex flex-col gap-4">
+<!-- Drag Handle -->
+<div class="w-10 h-1 bg-outline-variant/60 rounded-full mx-auto -mt-1 mb-1"></div>
+<!-- Category & Amount Header -->
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-2xl bg-secondary-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[24px]" data-icon="restaurant" data-weight="fill" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+<div class="flex flex-col">
+<span class="text-title-lg font-title-lg text-on-surface">Ăn uống</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">22/11/2026 • 12:15</span>
+</div>
+</div>
+</div>
+<!-- Prominent VND Amount -->
+<div class="bg-surface-container-low rounded-2xl px-4 py-3.5 flex items-baseline justify-between border border-outline-variant/30">
+<span class="text-label-md font-label-md text-on-surface-variant">Số tiền đã chi</span>
+<span class="text-display-lg font-display-lg text-primary tabular-nums">65.000 ₫</span>
+</div>
+<!-- Note -->
+<div class="flex items-start gap-2.5 px-1">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant mt-0.5 shrink-0" data-icon="notes">notes</span>
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Ghi chú</span>
+<p class="text-body-md font-body-md text-on-surface font-medium">Cơm sườn bì chả</p>
+</div>
+</div>
+<!-- Saved Receipt Thumbnail -->
+<div class="flex items-center gap-3 p-2.5 rounded-2xl bg-surface-container-low border border-outline-variant/30">
+<img class="w-14 h-14 rounded-xl object-cover border border-outline-variant/40 shrink-0" data-alt="A close-up top-down photograph of a neat Vietnamese paper restaurant receipt resting on a warm cream wooden cafe table. Soft natural morning sunlight casts gentle shadows, highlighting the warm beige and terracotta tones of the cozy minimalist aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKexXftFIEjqlNZi9SPA1Qrh0fh7BUP93ZEx7glPoVhLlazTULkexJq51KL7rP5BfjouxnWGSOa2_i0rP_M2YWavrYgwTmOs8fRsSQmnLSNp6czYhvvAmM_p0yHAhWpqlKbrg8jwOivbDtMg8T0lq2n-BzKm5mwSAvawx2lgDGcwUdJ5-_oi7earRqeLhAiHqhuFQTw7IbTYd61tvW_tsAg_kz7Wp4HfElc_DGM-AD"/>
+<div class="flex flex-col flex-1 min-w-0">
+<span class="text-label-md font-label-md text-on-surface truncate">Ảnh hóa đơn đã lưu</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Quét tự động • 12:16</span>
+</div>
+<button aria-label="Xem ảnh hóa đơn" class="w-11 h-11 rounded-xl flex items-center justify-center text-on-surface-variant hover:bg-surface-container active:scale-[0.98] transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="zoom_in">zoom_in</span>
+</button>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-2.5 pt-1">
+<button class="w-full min-h-[44px] rounded-2xl bg-primary-container text-on-primary text-label-lg font-label-lg flex items-center justify-center gap-2 hover:opacity-95 active:scale-[0.98] transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="edit">edit</span>
+<span>Chỉnh sửa</span>
+</button>
+<button class="w-full min-h-[44px] rounded-2xl bg-error-container/70 text-on-error-container text-label-lg font-label-lg flex items-center justify-center gap-2 hover:bg-error-container active:scale-[0.98] transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="delete">delete</span>
+<span>Xóa khoản chi</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Section 2: Hộp thoại xác nhận xóa -->
+<section aria-labelledby="section-delete-modal">
+<div class="flex items-center justify-between mb-2.5 px-1">
+<span class="text-label-md font-label-md text-on-surface-variant" id="section-delete-modal">2. Hộp thoại xác nhận xóa</span>
+<span class="text-label-sm font-label-sm text-outline bg-surface-container px-2.5 py-0.5 rounded-full">Dialog</span>
+</div>
+<div class="bg-surface-container-lowest rounded-[24px] border border-outline-variant/40 p-5 shadow-[0_8px_24px_rgba(53,41,33,0.08)] flex flex-col gap-4">
+<div class="flex items-start gap-3.5">
+<div class="w-11 h-11 rounded-2xl bg-error-container flex items-center justify-center text-on-error-container shrink-0">
+<span class="material-symbols-outlined text-[22px]" data-icon="delete_forever">delete_forever</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Xóa khoản chi này?</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Tổng chi ngày và tháng sẽ được tính lại ngay.</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3 pt-1">
+<button class="min-h-[44px] rounded-2xl bg-secondary-container/70 text-on-secondary-fixed text-label-lg font-label-lg flex items-center justify-center hover:bg-secondary-container active:scale-[0.98] transition-all duration-200" type="button">
+              Hủy
+            </button>
+<button class="min-h-[44px] rounded-2xl bg-primary-container text-on-primary text-label-lg font-label-lg flex items-center justify-center hover:opacity-95 active:scale-[0.98] transition-all duration-200" type="button">
+              Xóa
+            </button>
+</div>
+</div>
+</section>
+<!-- Section 3: Trạng thái Ngày trống (Empty State) -->
+<section aria-labelledby="section-empty-state">
+<div class="flex items-center justify-between mb-2.5 px-1">
+<span class="text-label-md font-label-md text-on-surface-variant" id="section-empty-state">3. Trạng thái Ngày trống (Empty State)</span>
+<span class="text-label-sm font-label-sm text-outline bg-surface-container px-2.5 py-0.5 rounded-full">Dưới lịch</span>
+</div>
+<div class="bg-surface-container-lowest rounded-[24px] border border-outline-variant/40 p-6 flex flex-col items-center text-center gap-4">
+<div class="w-36 h-36 rounded-full bg-surface-container-low flex items-center justify-center overflow-hidden border border-outline-variant/30">
+<img class="w-full h-full object-cover" data-alt="A cute, cozy flat-style illustration of a happy Pembroke Welsh Corgi dog lying down and relaxing peacefully on a soft peach-pink cushion. Warm cream background, soft terracotta and sage green accents, gentle lighting, airy minimalist Vietnamese mobile app aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiYW9KhkSXKk-tny3Ct_UuEwpctFGhbcEeAPvGP88AgqaHt6Bczm-luglLIlc8Fa62HSPKIYGx2gm72UzAW9YwjBfq8Awjgf4-KDLlbixUPx_Zhgs8I0BS3W4j82tsOFLEI8YcRPcPiZxGHEjuFkvwZCcj5Uqksca0wS03wF41XHz3WicJ9xUi8nYbtjW-t_TgVAj0VCUMaKf0M3PlFp5eCJYmKi1TYjBYog5ifQGU"/>
+</div>
+<div class="flex flex-col gap-1 max-w-[240px]">
+<p class="text-title-lg font-title-lg text-on-surface">Chưa có khoản chi nào trong ngày này</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Nghỉ ngơi một chút hoặc ghi lại khoản chi mới nhé.</p>
+</div>
+<button class="w-full min-h-[44px] rounded-2xl bg-secondary-container text-on-secondary-fixed text-label-lg font-label-lg flex items-center justify-center gap-1.5 hover:opacity-90 active:scale-[0.98] transition-all duration-200 px-5" type="button">
+<span>+ Thêm khoản chi đầu tiên</span>
+</button>
+</div>
+</section>
+</main>
+</div>
+</body></html>

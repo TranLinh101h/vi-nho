@@ -1,0 +1,343 @@
+{
+  "@@locale": "en",
+  "brandName": "TinyWallet",
+  "settings": "Settings",
+  "bookName": "Wallet name",
+  "bookNameHint": "Leave blank to use the default name.",
+  "saveName": "Save wallet name",
+  "appearance": "Appearance & 12 Zodiac Animals",
+  "zodiacPicker": "Choose a zodiac animal",
+  "livePreview": "Theme preview",
+  "language": "Language",
+  "calendar": "Calendar",
+  "summary": "Summary",
+  "reminders": "Reminders",
+  "back": "Back",
+  "sick": "Sick and muddy",
+  "panic": "Panicked",
+  "happy": "Delighted",
+  "calm": "Calm",
+  "close": "Close",
+  "cancel": "Cancel",
+  "selectMonthYear": "Choose month and year",
+  "previousYear": "Previous year",
+  "selectYear": "Choose a year",
+  "nextYear": "Next year",
+  "select": "Select",
+  "summaryError": "Couldn't load the spending summary.",
+  "day": "Day",
+  "month": "Month",
+  "noBudget": "No budget set",
+  "categoryBreakdown": "Category breakdown",
+  "emptySummary": "No expenses in this period.",
+  "categoryError": "Couldn't load expenses for this category.",
+  "categoryEmpty": "No expenses in this category during the selected period.",
+  "notificationPermission": "Allow notifications for this app in Android settings.",
+  "settingsSaveError": "Couldn't save settings.",
+  "restoreQuestion": "Restore backup?",
+  "restoreWarning": "This will replace your current expenses, receipt photos, reminders, and settings.",
+  "restore": "Restore",
+  "restoreSuccess": "Backup restored.",
+  "backupTooLarge": "The backup exceeds 128 MB.",
+  "backupSaved": "TinyWallet backup saved.",
+  "backupInvalid": "The backup is invalid or exceeds 128 MB.",
+  "restoreError": "Couldn't restore the backup.",
+  "backupError": "Couldn't save the backup.",
+  "pinHelp": "Touch and hold the home screen, choose Widgets, then find the app.",
+  "settingsReadError": "Couldn't load settings.",
+  "dailyReminder": "Daily spending reminder",
+  "widgetPreview": "Home screen widget preview (4×2)",
+  "pinWidget": "Pin widget",
+  "backups": "Backup & restore",
+  "backupDescription": "The JSON file contains your data and receipt photos.",
+  "backup": "Back up",
+  "tipSupporter": "Support TinyWallet & the developer • Thank you!",
+  "tipTitle": "Support TinyWallet & the developer",
+  "privacy": "Privacy policy",
+  "spendingGoals": "Spending goals",
+  "dailyLimit": "Daily limit",
+  "monthlyLimit": "Monthly limit",
+  "budgetHelp": "Enter 0 for no limit. Your mascot reacts when you go over budget and recovers when a new month starts.",
+  "saveBudget": "Save budget",
+  "invalidBudget": "Enter a valid budget",
+  "widgetEmpty": "No expenses logged today!",
+  "widgetUrgent": "Time to log your spending! You haven't logged any expenses today.",
+  "widgetAdd": "+ Log now",
+  "unlimited": "No limit",
+  "expenseReadError": "Couldn't load expenses.",
+  "selectedDaySpent": "Selected day",
+  "selectedMonthSpent": "Selected month",
+  "addExpense": "Add expense",
+  "scanReceipt": "Scan receipt",
+  "emptyDay": "No expenses on this day",
+  "firstExpense": "+ Add your first expense",
+  "events": "Events & reminders",
+  "emptyEvents": "No events on this day",
+  "previousMonth": "Previous month",
+  "nextMonth": "Next month",
+  "today": "Today",
+  "remindersError": "Couldn't load reminders.",
+  "reminderUpdateError": "Couldn't update the reminder.",
+  "reminderIntro": "Keep track of bills and special days",
+  "myReminders": "My reminders",
+  "addReminder": "Add reminder",
+  "emptyReminders": "You haven't created any reminders yet.",
+  "specialDays": "Special days",
+  "lunarSolar": "Lunar & solar calendars",
+  "pastReminder": "Past",
+  "futureReminder": "Choose a reminder time in the future.",
+  "saveReminderError": "Couldn't save the reminder.",
+  "newReminder": "New reminder",
+  "editReminder": "Edit reminder",
+  "reminderName": "Reminder name",
+  "requireReminderName": "Enter a reminder name",
+  "repeat": "Repeat",
+  "saveReminder": "Save reminder",
+  "deleteReminderQuestion": "Delete this reminder?",
+  "deleteReminderInfo": "The app will stop sending notifications for this reminder.",
+  "delete": "Delete",
+  "deleteReminderError": "Couldn't delete the reminder.",
+  "deleteReminder": "Delete reminder",
+  "tipThanks": "Thank you for your support!",
+  "tipWish": "Wishing you a happy wallet this month!",
+  "tipFree": "TinyWallet is free and ad-free",
+  "tipIntro": "If TinyWallet makes expense tracking easier, you can leave a tip for the developer.",
+  "testTip": "Test mode • No charge",
+  "retry": "Try again",
+  "later": "Maybe later",
+  "receiptTooLarge": "Receipt photos must be smaller than 20 MB.",
+  "receiptReadError": "Couldn't read the photo. Try again or enter the details manually.",
+  "expenseSaveError": "Couldn't save the expense. Try again.",
+  "editExpense": "Edit expense",
+  "manualEntry": "Enter manually",
+  "takeReceipt": "Take photo",
+  "gallery": "Gallery",
+  "scannedReceipt": "Receipt scanned",
+  "receiptPhoto": "Receipt photo",
+  "reviewReceipt": "Review before saving",
+  "reviewPhoto": "Review the photo before saving",
+  "missingTotal": "Couldn't find the total. Enter the amount manually.",
+  "removeReceipt": "Remove receipt photo",
+  "amount": "Amount",
+  "invalidAmount": "Enter a valid amount greater than 0",
+  "note": "Note",
+  "saveExpense": "Save expense",
+  "expenseDetail": "Expense details",
+  "amountSpent": "Amount spent",
+  "savedReceipt": "Saved receipt photo",
+  "edit": "Edit",
+  "deleteExpenseQuestion": "Delete this expense?",
+  "deleteExpenseInfo": "Your daily and monthly totals will update immediately.",
+  "deleteExpenseError": "Couldn't delete the expense. Try again.",
+  "deleteExpense": "Delete expense",
+  "catRent": "Rent",
+  "catFood": "Food & drink",
+  "catShopping": "Shopping",
+  "catTransport": "Transport",
+  "catBills": "Bills",
+  "catHealth": "Health",
+  "catEntertainment": "Entertainment",
+  "catOther": "Other",
+  "repeatNone": "Never",
+  "repeatWeekly": "Weekly",
+  "repeatMonthly": "Monthly",
+  "repeatYearly": "Yearly",
+  "fullMoon": "Full moon (lunar day 15)",
+  "christmas": "Christmas (December 25)",
+  "tet": "Vietnamese Lunar New Year",
+  "fullMoonSchedule": "Reminds 1 day early • Monthly",
+  "christmasSchedule": "December 25 • Yearly",
+  "tetSchedule": "First day of the lunar year • Yearly",
+  "personalAlert": "It's time for your reminder.",
+  "fullMoonAlert": "Tomorrow is the full moon 🌕",
+  "holidayAlert": "Have a wonderful day!",
+  "channelDescription": "Spending, personal, and special-day reminders",
+  "tipCoffee": "Buy the developer a coffee",
+  "tipCoffeeDetail": "Fuel a late-night coding session",
+  "tipPate": "Treat your mascot",
+  "tipPateDetail": "A tasty meal for your little companion",
+  "tipPack": "Sponsor a bag of treats",
+  "tipPackDetail": "A month's worth of snacks",
+  "tipStreamError": "Google Play couldn't process the tip.",
+  "tipUnavailable": "Google Play is currently unavailable.",
+  "tipProductsError": "Couldn't load the tip options.",
+  "tipConnectError": "Couldn't connect to Google Play.",
+  "tipTestError": "Couldn't save the test tip.",
+  "tipCheckoutError": "Couldn't open Google Play checkout.",
+  "tipVerifyError": "Couldn't confirm the payment with Google Play.",
+  "tipPaymentError": "Google Play reported a payment error.",
+  "tipRecordError": "Couldn't confirm the tip.",
+  "mascotStatus": "Today's mood",
+  "monthlyTotal": "Total spent in {date}",
+  "@monthlyTotal": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dailyTotal": "Total spent on {date}",
+  "@dailyTotal": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetLeft": "{amount} left in your budget",
+  "@budgetLeft": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetOver": "{amount} over budget",
+  "@budgetOver": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryCount": "{count, plural, one{1 category} other{{count} categories}}",
+  "@categoryCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "expenseCount": "{count, plural, one{1 expense} other{{count} expenses}}",
+  "@expenseCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daySpending": "Spending on {date}",
+  "@daySpending": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderTimeHint": "Get a reminder to log spending every day at {time}.",
+  "@reminderTimeHint": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "alertTime": "It’s {time}! Have you logged today's expenses?",
+  "@alertTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "privacyUpdated": "Updated {date}",
+  "@privacyUpdated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationFor": "Notification for {title}",
+  "@notificationFor": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "fullMoonMonth": "Full moon of lunar month {month}",
+  "@fullMoonMonth": {
+    "placeholders": {
+      "month": {
+        "type": "int"
+      }
+    }
+  },
+  "ratName": "Rat",
+  "ratSick": "Rat's nest is a mess. We'll tidy up next month!",
+  "ratPanic": "Eek! Today's stash of seeds is gone!",
+  "ratHappy": "Squeak! Let's tuck each expense away in the nest.",
+  "ratCalm": "The seed stash is looking good today.",
+  "oxName": "Water Buffalo",
+  "oxSick": "Buffalo needs a rest. We'll be back in the field next month.",
+  "oxPanic": "Whoa! We've crossed today's spending line.",
+  "oxHappy": "Buffalo says hello! One steady step and one entry at a time.",
+  "oxCalm": "Steady steps. Today's spending is right on track.",
+  "tigerName": "Tiger",
+  "tigerSick": "Little Tiger is muddy. Fresh paws next month!",
+  "tigerPanic": "A little roar: we're over today's limit!",
+  "tigerHappy": "A friendly growl! Let's track today's expenses.",
+  "tigerCalm": "Claws tucked in. Today's budget is looking good.",
+  "catName": "Cat",
+  "catSick": "Cat tangled the yarn. We'll untangle it next month.",
+  "catPanic": "Meow! Today's limit rolled right past my paws!",
+  "catHappy": "Meow, hello! Let's log expenses and find a sunny spot.",
+  "catCalm": "Purr. Today's spending is neatly in order.",
+  "dragonName": "Dragon",
+  "dragonSick": "Dragon's flame is low. We'll fly again next month!",
+  "dragonPanic": "Oops! We flew right past today's spending limit!",
+  "dragonHappy": "Dragon waves a wing. Let's record each expense!",
+  "dragonCalm": "Smooth flying! Today's spending is within range.",
+  "snakeName": "Snake",
+  "snakeSick": "Snake is curled up for a rest. We'll slither on next month.",
+  "snakePanic": "Hiss! We slithered past today's limit!",
+  "snakeHappy": "A friendly hiss! Let's put our expenses in order.",
+  "snakeCalm": "Snake is basking. Today's spending is nicely on track.",
+  "horseName": "Horse",
+  "horseSick": "Horse got muddy. We'll be back on dry ground next month.",
+  "horsePanic": "Neigh! We galloped past today's budget!",
+  "horseHappy": "Hello from Horse! Let's start with one expense.",
+  "horseCalm": "An easy trot. Today's spending is in rhythm.",
+  "goatName": "Goat",
+  "goatSick": "Goat needs a rest on the hillside. We'll climb again next month.",
+  "goatPanic": "Baa! We hopped over today's spending limit!",
+  "goatHappy": "Goat nods hello. Let's log one expense at a time.",
+  "goatCalm": "Goat grazes happily. Today's spending is within budget.",
+  "monkeyName": "Monkey",
+  "monkeySick": "Monkey got muddy. We'll swing again next month.",
+  "monkeyPanic": "Eek! We swung right past today's limit!",
+  "monkeyHappy": "Monkey swings by to say hi! Let's log our spending.",
+  "monkeyCalm": "Monkey portioned the bananas perfectly. Spending is on track!",
+  "roosterName": "Rooster",
+  "roosterSick": "Rooster's feathers are ruffled. We'll crow again next month.",
+  "roosterPanic": "Cock-a-doodle-doo! We're over today's budget!",
+  "roosterHappy": "Cock-a-doodle-doo, hello! Let's open the wallet and log an expense.",
+  "roosterCalm": "Rooster can preen in peace. Today's spending is on track.",
+  "dogName": "Dog",
+  "dogSick": "Pup feels sick and muddy. I'll be better next month!",
+  "dogPanic": "Woof! We're over today's spending limit!",
+  "dogHappy": "A tail-wagging hello! Let's log today's spending together.",
+  "dogCalm": "Pup is resting happily. Today's spending is right on track!",
+  "pigName": "Pig",
+  "pigSick": "Pig is muddy. We'll start saving again next month.",
+  "pigPanic": "Oink! We went over today's spending limit!",
+  "pigHappy": "Oink, hello! Let's write down a little expense.",
+  "pigCalm": "Pig can snooze. Today's spending is within budget.",
+  "privacySection1Title": "Data stored on your device",
+  "privacySection1Body": "TinyWallet (com.tlmobile.socun) helps you log and review expenses. You can use it without an account. Expenses, notes, dates, categories, receipt photos, limits, reminders, wallet preferences, and your supporter status are stored on your device. TinyWallet has no server for collecting or syncing this data, shows no ads, and does not use spending data to track you.",
+  "privacySection2Title": "Receipt photos and permissions",
+  "privacySection2Body": "When you choose Take photo or Gallery, Android opens the camera or photo picker for the image you select. ML Kit recognizes text on your device. TinyWallet does not send the photo or the recognized text to a server. If you save a receipt with an expense, the app keeps a copy in its private storage. If you grant notification permission, the app uses it for the reminders you enable. If you pin the widget, your wallet name, today’s spending, and the daily limit may appear on your home screen.",
+  "privacySection3Title": "Backups, retention, and deletion",
+  "privacySection3Body": "Data stays in the app until you delete individual items, restore a backup, clear the app’s data in Android settings, or uninstall it. JSON backups may contain notes, receipt photos, and settings. The app creates or reads a backup when you request it and choose a location. If you use a cloud storage service, its policy applies. You can separately delete exported backups and the original photos in your gallery.",
+  "privacySection4Title": "Tips through Google Play",
+  "privacySection4Body": "Tipping is optional. If you leave a tip, Google Play processes the payment and supplies the transaction status so the app can confirm it and record your supporter status on your device. TinyWallet does not receive or store your card number. Google handles account and payment data under its own privacy policy.",
+  "privacySection5Title": "Contact",
+  "privacySection5Body": "For privacy questions or help deleting data, email the address below. We use the message and email address you provide to respond and handle your request.",
+  "languageVietnamese": "Tiếng Việt",
+  "languageEnglish": "English",
+  "dataAndSupport": "Data & support",
+  "zodiacCompanion": "Choose your companion",
+  "zodiacThemeColors": "Theme colors",
+  "supportOptions": "View tip options"
+}

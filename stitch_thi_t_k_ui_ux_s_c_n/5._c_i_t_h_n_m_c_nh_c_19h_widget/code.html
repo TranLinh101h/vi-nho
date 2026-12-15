@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sổ Cún — Cài Đặt Hạn Mức, Nhắc 19h &amp; Xem Trước Widget</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-bright": "#fff8f0",
+            "secondary-fixed": "#fbdccf",
+            "outline": "#86736e",
+            "tertiary-fixed-dim": "#bdcaba",
+            "secondary-fixed-dim": "#dec0b4",
+            "error": "#ba1a1a",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#574239",
+            "primary-fixed": "#ffdbd1",
+            "tertiary-fixed": "#d9e6d5",
+            "on-primary": "#ffffff",
+            "on-primary-container": "#ffcfc2",
+            "primary": "#743523",
+            "inverse-surface": "#33302a",
+            "secondary-container": "#f8d9cc",
+            "outline-variant": "#d9c1bb",
+            "on-tertiary-fixed-variant": "#3e4a3d",
+            "tertiary": "#3f4a3e",
+            "on-primary-fixed-variant": "#733422",
+            "on-surface": "#1e1b16",
+            "surface-variant": "#e8e2d9",
+            "primary-container": "#914c38",
+            "surface-dim": "#dfd9d0",
+            "surface-container-lowest": "#ffffff",
+            "secondary": "#70594f",
+            "on-tertiary-container": "#d0ddcc",
+            "on-secondary": "#ffffff",
+            "primary-fixed-dim": "#ffb5a0",
+            "surface-container-low": "#f9f3ea",
+            "surface-tint": "#904b37",
+            "on-error": "#ffffff",
+            "on-background": "#1e1b16",
+            "inverse-primary": "#ffb5a0",
+            "on-surface-variant": "#54433f",
+            "inverse-on-surface": "#f7f0e7",
+            "on-primary-fixed": "#3a0a01",
+            "on-tertiary": "#ffffff",
+            "on-secondary-container": "#755e53",
+            "background": "#fff8f0",
+            "surface-container-highest": "#e8e2d9",
+            "error-container": "#ffdad6",
+            "surface-container-high": "#eee7de",
+            "tertiary-container": "#566255",
+            "surface-container": "#f4ede4",
+            "on-tertiary-fixed": "#131e14",
+            "surface": "#fff8f0",
+            "on-secondary-fixed": "#281810"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1.25rem",
+            "gutter": "1rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "title-lg": ["Be Vietnam Pro"],
+            "headline-md": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "label-md": ["Be Vietnam Pro"],
+            "headline-sm": ["Be Vietnam Pro"],
+            "label-sm": ["Be Vietnam Pro"],
+            "headline-lg": ["Be Vietnam Pro"],
+            "body-sm": ["Be Vietnam Pro"],
+            "label-lg": ["Be Vietnam Pro"],
+            "display-lg": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "title-lg": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+            "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex justify-center">
+<div class="w-full max-w-[390px] min-h-screen bg-surface flex flex-col">
+<!-- Unified Header -->
+<header class="sticky top-0 z-40 bg-surface flex justify-between items-center w-full px-5 py-3">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden border border-outline-variant/40">
+<span class="material-symbols-outlined text-primary-container text-[22px]" data-icon="pets" style="font-variation-settings: 'FILL' 1;">pets</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">Sổ Cún</span>
+</div>
+<nav class="flex items-center gap-1">
+<button class="min-h-[44px] px-3.5 rounded-full bg-secondary-container text-primary font-label-lg text-label-lg font-semibold flex items-center justify-center transition-all duration-200 active:scale-[0.98]" type="button">
+          Mục tiêu
+        </button>
+<button class="min-h-[44px] px-3 rounded-full text-on-surface-variant font-label-lg text-label-lg flex items-center justify-center hover:bg-surface-container transition-all duration-200 active:scale-[0.98]" type="button">
+          Trang chủ
+        </button>
+</nav>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-5 pt-2 pb-8 flex flex-col gap-space-md">
+<!-- 1. Mục tiêu chi tiêu Card -->
+<section class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/40 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h1 class="font-title-lg text-title-lg text-on-surface">Mục tiêu chi tiêu</h1>
+<span class="material-symbols-outlined text-primary-container text-[20px]" data-icon="savings">savings</span>
+</div>
+<div class="flex flex-col gap-3.5">
+<!-- Hạn mức ngày -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="daily-limit">Hạn mức ngày</label>
+<div class="relative flex items-center">
+<input class="w-full min-h-[48px] px-4 rounded-xl bg-surface-container-lowest border border-outline-variant/60 text-on-surface font-title-lg text-title-lg tabular-nums focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors" id="daily-limit" inputmode="numeric" type="text" value="200.000 ₫"/>
+</div>
+</div>
+<!-- Hạn mức tháng -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="monthly-limit">Hạn mức tháng</label>
+<div class="relative flex items-center">
+<input class="w-full min-h-[48px] px-4 rounded-xl bg-surface-container-lowest border border-outline-variant/60 text-on-surface font-title-lg text-title-lg tabular-nums focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors" id="monthly-limit" inputmode="numeric" type="text" value="5.000.000 ₫"/>
+</div>
+</div>
+</div>
+<!-- Helper note with small Corgi icon -->
+<div class="bg-surface-container-low rounded-xl p-3.5 flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex-shrink-0 flex items-center justify-center mt-0.5">
+<span class="material-symbols-outlined text-primary-container text-[18px]" data-icon="pets" style="font-variation-settings: 'FILL' 1;">pets</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Cún sẽ đổi biểu cảm khi bạn gần chạm hoặc vượt hạn mức, và tự khỏe lại vào ngày 01 tháng sau.
+          </p>
+</div>
+</section>
+<!-- 2. Nhắc ghi chi tiêu hằng ngày Card -->
+<section class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/40 flex flex-col gap-3">
+<div class="flex items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<h2 class="font-title-lg text-title-lg text-on-surface">Nhắc ghi chi tiêu hằng ngày</h2>
+</div>
+<!-- Toggle Switch (ON by default, 44x44pt touch target) -->
+<button aria-checked="true" aria-label="Bật nhắc ghi chi tiêu hằng ngày" class="min-w-[44px] min-h-[44px] flex items-center justify-end focus:outline-none" id="reminder-toggle" role="switch" type="button">
+<span class="w-12 h-7 rounded-full bg-primary-container p-1 flex items-center transition-colors duration-200" id="toggle-track">
+<span class="w-5 h-5 rounded-full bg-on-primary shadow-sm transform translate-x-5 transition-transform duration-200" id="toggle-thumb"></span>
+</span>
+</button>
+</div>
+<div class="flex items-center gap-2.5 flex-wrap">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-primary-container font-label-lg text-label-lg tabular-nums">
+<span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span>
+            19:00
+          </span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Nhắc nhẹ mỗi tối lúc 19:00 để không quên ghi sổ
+          </p>
+</div>
+</section>
+<!-- 3. Xem trước Widget màn hình chính (4×2) -->
+<section class="flex flex-col gap-3 pt-1">
+<div class="flex items-center justify-between px-0.5">
+<h2 class="font-title-lg text-title-lg text-on-surface">Xem trước Widget màn hình chính (4×2)</h2>
+</div>
+<!-- Widget State 1: Chưa ghi khoản nào hôm nay -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 border border-outline-variant/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<img class="w-12 h-12 rounded-xl object-cover bg-secondary-container flex-shrink-0 border border-outline-variant/30" data-alt="A cute, friendly illustrated Welsh Corgi puppy sitting and looking expectant with bright curious eyes and perked ears, rendered in a warm flat-vector minimalist style with soft cream, terracotta brown, and peach tones on a clean warm cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIXwpw-zfALX_bR5nNN_xyr9bxLDczuZ2SVWH9TEF-SpH8szMOrXcuEeHhjABcfyb3qcFT3k86ymlIC08dxF68kK9IfRUSX_on6u-3kdZ6-1aaxuYg247fPf7UNdiBmqeYI5d7wTaj0Nwep4R1j2ILGrFKhhosmq7rs_N1pHWj75umUn3w0E5kQx-cBxAb3bqKBiyzqzeEQfX713i6JsusaWEfga2T3JqegMFrr-Af"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Chưa ghi khoản nào hôm nay</span>
+<p class="font-body-sm text-body-sm font-medium text-on-surface leading-snug">
+                Hôm nay chưa ghi khoản nào — Chạm để ghi nhanh!
+              </p>
+</div>
+</div>
+<button class="min-h-[44px] px-3.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md whitespace-nowrap flex-shrink-0 flex items-center justify-center transition-all duration-200 active:scale-[0.98]" type="button">
+            + Ghi ngay
+          </button>
+</div>
+<!-- Widget State 2: Đã ghi chi tiêu -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 border border-outline-variant/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 flex-1 min-w-0">
+<img class="w-12 h-12 rounded-xl object-cover bg-tertiary-fixed flex-shrink-0 border border-outline-variant/30" data-alt="A happy, smiling illustrated Welsh Corgi puppy with a cheerful expression and rosy cheeks, rendered in a warm flat-vector minimalist style with soft cream, terracotta brown, and sage green accents on a clean warm cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXnqCBtJQIOr8wfKVb3QzbkPzo6j5lu1lmeEuUoxacrZNsI0In-JED7k-omY22QfZEhLvz3u2ffIUGGDo-gymU6HPpusgFYuWzidShN1ejlUEDX4CQIIrEDLE76ApkBxk8JjV2lE-I-v51yDZKJHG7S2JZd1oGeTLtI4cm6dswhlabvEmBwMhnN4LCDstbvKjie4XT-H_f2NN1HmAE44R7hPEvqY86WuyAzp_IN4l5"/>
+<div class="flex flex-col gap-1.5 flex-1 min-w-0">
+<div class="flex items-baseline justify-between gap-2">
+<span class="font-body-sm text-body-sm font-semibold text-on-surface tabular-nums truncate">
+                  Hôm nay: 185.000 ₫ / 200.000 ₫
+                </span>
+</div>
+<!-- Progress bar (92.5% filled) -->
+<div class="w-full h-2 rounded-full bg-secondary-container/50 overflow-hidden">
+<div class="h-full rounded-full bg-primary-container" style="width: 92.5%;"></div>
+</div>
+</div>
+</div>
+<button aria-label="Thêm chi tiêu" class="w-11 h-11 min-w-[44px] min-h-[44px] rounded-full bg-primary-container text-on-primary flex items-center justify-center flex-shrink-0 transition-all duration-200 active:scale-[0.98]" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="add">add</span>
+</button>
+</div>
+</section>
+<!-- 4. Warm prominent button at bottom -->
+<div class="pt-2">
+<button class="w-full min-h-[48px] rounded-2xl bg-secondary-container text-primary-container font-title-lg text-title-lg flex items-center justify-center gap-2 transition-all duration-200 active:scale-[0.98] hover:bg-secondary-fixed" type="button">
+<span>Ủng hộ Cún &amp; Dev ❤️</span>
+</button>
+</div>
+</main>
+</div>
+<script>
+    const toggleBtn = document.getElementById('reminder-toggle');
+    const toggleTrack = document.getElementById('toggle-track');
+    const toggleThumb = document.getElementById('toggle-thumb');
+
+    if (toggleBtn && toggleTrack && toggleThumb) {
+      toggleBtn.addEventListener('click', () => {
+        const isChecked = toggleBtn.getAttribute('aria-checked') === 'true';
+        const nextState = !isChecked;
+        toggleBtn.setAttribute('aria-checked', String(nextState));
+
+        if (nextState) {
+          toggleTrack.classList.remove('bg-surface-variant');
+          toggleTrack.classList.add('bg-primary-container');
+          toggleThumb.classList.add('translate-x-5');
+          toggleThumb.classList.remove('translate-x-0');
+        } else {
+          toggleTrack.classList.remove('bg-primary-container');
+          toggleTrack.classList.add('bg-surface-variant');
+          toggleThumb.classList.remove('translate-x-5');
+          toggleThumb.classList.add('translate-x-0');
+        }
+      });
+    }
+  </script>
+</body></html>
