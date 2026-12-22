@@ -122,7 +122,7 @@ class _SoCunAppState extends ConsumerState<SoCunApp>
           debugPrint('Could not receive widget link: $error'),
     );
 
-    unawaited(_recordOpen(refreshWelcome: true, requestOnFirstUse: true));
+    unawaited(_recordOpen(refreshWelcome: true, requestPermission: true));
     try {
       final launched = await HomeWidget.initiallyLaunchedFromHomeWidget();
       final recovery = await ImagePicker().retrieveLostData();
@@ -152,17 +152,17 @@ class _SoCunAppState extends ConsumerState<SoCunApp>
 
   Future<void> _recordOpen({
     required bool refreshWelcome,
-    bool requestOnFirstUse = false,
+    bool requestPermission = false,
   }) {
     return _opening ??= _doRecordOpen(
       refreshWelcome,
-      requestOnFirstUse,
+      requestPermission,
     ).whenComplete(() => _opening = null);
   }
 
   Future<void> _doRecordOpen(
     bool refreshWelcome,
-    bool requestOnFirstUse,
+    bool requestPermission,
   ) async {
     try {
       final key = dateKey(DateTime.now());
@@ -178,9 +178,9 @@ class _SoCunAppState extends ConsumerState<SoCunApp>
           AppSettingsCompanion(lastOpenedDate: Value(key)),
         );
       }
-      if (requestOnFirstUse &&
-          config.lastOpenedDate.isEmpty &&
-          config.dailyReminderEnabled) {
+      // Ask on every launch, not only the first: Android stops showing the
+      // prompt by itself once the user has declined it twice.
+      if (requestPermission && await _wantsNotifications(config)) {
         await _requestNotifications();
       }
       _scheduleSync();
@@ -188,6 +188,10 @@ class _SoCunAppState extends ConsumerState<SoCunApp>
       debugPrint('Could not record app launch: $error');
     }
   }
+
+  Future<bool> _wantsNotifications(AppSetting config) async =>
+      config.dailyReminderEnabled ||
+      (await _db.select(_db.reminders).get()).any((item) => item.isEnabled);
 
   Future<bool> _requestNotifications() {
     return _permission ??= _doRequestNotifications().whenComplete(
